@@ -6,11 +6,25 @@ Je conçois des assistants qui répondent à partir des documents d'une équipe 
 
 ## Les projets en images
 
-| WYN Analytics · Comparer les revenus par région | Veltiko Studio · Préparer un panier en caisse |
-| --- | --- |
-| [![Éditeur de graphique dans WYN Analytics](galerie/captures/analytics.webp)](galerie/README.md#wyn-analytics) | [![Caisse de démonstration de Veltiko](galerie/captures/veltiko.webp)](galerie/README.md#veltiko-studio) |
-| **WYNPDF · Extraire un tableau vers Excel** | **Quotileo · Organiser sa journée** |
-| [![Contrôle des cellules avant export dans WYNPDF](galerie/captures/pdf.webp)](galerie/README.md#wynpdf) | [![Budget, tâches et agenda dans Quotileo](galerie/captures/quotileo.webp)](galerie/README.md#quotileo) |
+### WYN Analytics | Comparer les ventes par région
+
+À partir du fichier de ventes, je choisis la région et le chiffre d’affaires dans le constructeur de graphiques. Les réglages, le nombre de lignes et le graphique restent visibles ensemble.
+
+[![WYN Analytics avec le graphique de chiffre d’affaires par région et ses réglages](galerie/captures/analytics.webp)](galerie/captures/analytics.webp?raw=1)
+
+### WYNPDF | Travailler sur un rapport ouvert
+
+Le rapport de ventes reste à l’écran pendant que je parcours les outils de modification, d’export et de fusion. [Voir aussi le document en mode lecture](galerie/captures/pdf-document.webp?raw=1)
+
+[![Rapport de ventes ouvert dans WYNPDF avec le panneau Tous les outils](galerie/captures/pdf.webp)](galerie/captures/pdf.webp?raw=1)
+
+### Wyn Video | Vérifier un plan dans le montage
+
+L’aperçu montre le plan à la position du curseur. Les pistes en dessous permettent de situer l’image, les sous-titres et le son dans la séquence.
+
+[![Wyn Video avec un plan du Gardien de l’Étoile Magique dans le moniteur et les pistes de montage en dessous](galerie/captures/video.webp)](galerie/captures/video.webp?raw=1)
+
+### Parcourir les 23 réalisations
 
 - **IA, données et automatisation** · [BI Copilot Studio](galerie/README.md#bi-copilot-studio) · [WYN DevHub](galerie/README.md#wyn-devhub) · [WYN Analytics](galerie/README.md#wyn-analytics) · [WYN Prospect](galerie/README.md#wyn-prospect)
 - **Commerce et gestion** · [Parycy](galerie/README.md#parycy) · [Veltiko Studio](galerie/README.md#veltiko-studio) · [CashPilot](galerie/README.md#cashpilot) · [RelancePro](galerie/README.md#relancepro) · [WYN Copilote](galerie/README.md#wyn-copilote) · [WYN Cockpit](galerie/README.md#wyn-cockpit) · [CIVOREA](galerie/README.md#civorea) · [WYN Group](galerie/README.md#wyn-group)
@@ -40,7 +54,7 @@ Le lecteur peut vérifier la règle directement dans le [script d'enrichissement
 
 **Du fichier de ventes au tableau de bord.** Parycy permet à un commerçant d'importer un fichier CSV ou Excel, de suivre son chiffre d'affaires, ses commandes et son panier moyen, puis de retrouver ses rapports au même endroit. [Découvrir Parycy](https://www.parycy.fr/) · [Parcourir les écrans sur WYN Group](https://www.wyngroup.fr/logiciels/parycy)
 
-[![Tableau de bord de Parycy, capture publique de WYN Group avec les données sensibles floutées](https://www.wyngroup.fr/images/parycy/accueil-integral-floute.png)](https://www.wyngroup.fr/logiciels/parycy)
+[![Démonstration interactive de Parycy sur ordinateur](galerie/captures/parycy.webp)](galerie/captures/parycy.webp?raw=1)
 
 ## Quatre études de cas
 
