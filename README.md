@@ -1,166 +1,59 @@
-# Portfolio WYN Analytics  
+# Wilfried YA | IA appliquée et analyse de données
 
-Bienvenue dans mon espace professionnel dédié aux visualisations, analyses et projets Data.  
-Ce dépôt regroupe l’ensemble de mon travail en **SQL**, **Python**, **Power BI**, **visualisation**, et **analyse de données**.
+Je conçois des assistants qui répondent à partir des documents d'une équipe et des outils qui l'aident à comprendre ses chiffres. J'aime pouvoir montrer d'où vient une réponse, qu'elle s'appuie sur un passage de documentation, une requête SQL ou un indicateur Power BI.
 
----
+[IA documentaire et orchestration](#ia-documentaire-et-orchestration) · [Parycy](#parycy) · [Études de cas](#quatre-études-de-cas) · [Contact](#travaillons-ensemble)
 
-## 1. Analyses & Modélisation en SQL  
+## IA documentaire et orchestration
 
-Conception et exploitation de bases de données relationnelles pour l’analyse métier.
+**« D'où vient la commune affichée sur cette carte ? »** Une question aussi simple oblige un assistant à retrouver une règle de calcul, à l'expliquer et à en préciser la limite. C'est le type de problème que je traite avec le **RAG** (génération augmentée par la recherche) et l'**orchestration**. Je relie la recherche documentaire, la lecture des sources et la rédaction d'une réponse vérifiable.
 
-Compétences mises en œuvre :  
-- Modélisation relationnelle (schémas en étoile / Snowflake)  
-- Création de bases SQL Server et PostgreSQL  
-- Jointures complexes (INNER, LEFT, RIGHT)  
-- Agrégations & Group By  
-- Fonctions analytiques
-- Sous-requêtes & CTE  
-- Optimisation de requêtes  
-- Création de vues & procédures stockées  
+```mermaid
+flowchart LR
+    Q["Question métier"] --> R["Recherche dans les documents"]
+    R --> S{"Source suffisante ?"}
+    S -->|Oui| A["Réponse avec sa source"]
+    S -->|Non| P["Demande de précision"]
+```
 
-**Dossier :** [`sql/`](sql/)
+**Exemple de réponse attendue** dans mon étude sur les radars fixes en France.
 
----
+> Le fichier d'origine donne les coordonnées du radar. Pour construire la carte, j'ai associé chaque radar à la commune dont le centre est le plus proche selon le calcul du script SQL. Près d'une limite communale, ce rattachement peut différer de la commune administrative réelle.
 
-##  2. Analyses exploratoires, Data cleaning, Visualisations en Python  
-Analyses exploratoires (EDA), data cleaning et visualisations réalisées avec :  
-- `pandas`  
-- `matplotlib`  
-- `seaborn`  
-- `numpy`  
+Le lecteur peut vérifier la règle directement dans le [script d'enrichissement géographique](projects/Analyse_des_radars_en_France/2_sql/04_enrichissement_geographique.sql) et en voir l'application dans la [vue territoriale](projects/Analyse_des_radars_en_France/5_images/3-Analyse_territoriale.png).
 
- **Dossier :** [`python/`](python/)
+## Parycy
 
----
+**Du fichier de ventes au tableau de bord.** Parycy permet à un commerçant d'importer un fichier CSV ou Excel, de suivre son chiffre d'affaires, ses commandes et son panier moyen, puis de retrouver ses rapports au même endroit. [Découvrir Parycy](https://www.parycy.fr/) · [Parcourir les écrans sur WYN Group](https://www.wyngroup.fr/logiciels/parycy)
 
-##  3. Dashboards Power BI  
-Création de dashboards interactifs orientés métiers :  
-- KPIs  
-- storytelling data  
-- insights business  
-- analyses sectorielles  
+[![Tableau de bord de Parycy, capture publique de WYN Group avec les données sensibles floutées](https://www.wyngroup.fr/images/parycy/accueil-integral-floute.png)](https://www.wyngroup.fr/logiciels/parycy)
 
- **Dossier :** [`powerbi/`](powerbi/)
+## Quatre études de cas
 
----
+### BoutiqueFR | Quelles ventes font le chiffre d'affaires ?
 
-##  4. Projets Data complets  
-Projets incluant :  
-- nettoyage et préparation de données  
-- analyses statistiques  
-- EDA approfondies  
-- visualisations avancées  
-- interprétations & insights  
-- dashboards interactifs (Power BI)  
+Sur une boutique fictive, j'ai relié les commandes, les paiements et les stocks dans un modèle décisionnel. La synthèse commerciale permet de partir du chiffre d'affaires et du panier moyen, puis d'examiner les produits qui contribuent aux ventes. [Explorer le projet](projects/BoutiqueFR_Analytics/) · [Lire les requêtes de calcul des indicateurs](projects/BoutiqueFR_Analytics/2_sql/04_requetes_kpi.sql)
 
- **Dossier :** [`projects/`](projects/)
+[![Tableau de bord Power BI de BoutiqueFR présentant la synthèse commerciale](projects/BoutiqueFR_Analytics/5_images/02-Vue_d_ensemble_commerciale.png)](projects/BoutiqueFR_Analytics/5_images/02-Vue_d_ensemble_commerciale.png)
 
----
+### OpenMedic | Comment évolue la consommation d'antibiotiques en France ?
 
+J'ai préparé six années de données de l'Assurance Maladie dans Python pour comparer les classes d'antibiotiques de 2019 à 2024. Le notebook permet de suivre la préparation et de retrouver les données derrière les graphiques. [Explorer le projet](projects/openmedic/) · [Ouvrir le notebook de préparation](projects/openmedic/01_exploration_nettoyage_OPEN_MEDIC_2019_2024.ipynb)
 
-## Analyse des radars fixes en France 
+[![Vue globale du rapport OpenMedic sur les antibiotiques en France](projects/openmedic/Images/Vision_globale.png)](projects/openmedic/Images/Vision_globale.png)
 
-Projet d’analyse décisionnelle basé sur les données open data des radars fixes en France (data.gouv), enrichies avec des données géographiques des communes.
-L’objectif est de simuler une mission de Data Analyst dans un contexte de **pilotage de la sécurité routière et de la couverture territoriale des dispositifs de contrôle**.
+### Centre d'appels | Quand le service atteint-il ses objectifs ?
 
-Le projet couvre l’ensemble de la chaîne analytique :
+Pour un directeur régional, j'ai construit un rapport Power BI qui rapproche volume d'appels, temps d'attente et niveau de service. Les mesures DAX et les filtres permettent de comparer les sites et les équipes, puis d'approfondir un écart. [Explorer le projet](projects/Call_Center_Performance_Analysis/) · [Voir le tableau de bord du service client](projects/Call_Center_Performance_Analysis/Images/Vision_globale_du_service_client.png)
 
-- Import et structuration des données brutes (radars + communes)  
-- Nettoyage et normalisation des données (types, dates, coordonnées)  
-- Enrichissement des données en associant chaque radar à une commune à partir de ses coordonnées GPS (coordonnées GPS -> commune la plus proche)  
-- Création d’une table analytique consolidée  
-- Construction de requêtes analytiques métier (répartition, tendances, indicateurs)  
-- Création de vues SQL dédiées à Power BI  
-- Modélisation BI et conception d’un dashboard décisionnel  
+### Radars fixes | Quels territoires sont les plus équipés ?
 
-#### Analyses réalisées
+Un département très peuplé peut compter beaucoup de radars. J'ai enrichi les coordonnées en SQL et rapporté les effectifs à la population pour que le lecteur puisse comparer les territoires selon les deux critères. [Explorer le projet](projects/Analyse_des_radars_en_France/) · [Voir l'analyse territoriale](projects/Analyse_des_radars_en_France/5_images/3-Analyse_territoriale.png)
 
-- Analyse de la répartition des radars par région, département et commune  
-- Analyse des types de radars (vitesse, feu rouge, vitesse moyenne, etc.)  
-- Analyse des vitesses maximales autorisées (VMA) contrôlées  
-- Analyse temporelle des mises en service des radars  
-- Identification des zones les plus équipées  
-- Calcul d’indicateurs de densité (ex : radars par zone géographique)  
-- Exploration de la couverture territoriale des dispositifs de contrôle  
+**Accès par outil** · [SQL](sql/) · [Python](python/) · [Power BI](powerbi/)
 
-#### Technologies utilisées
+## Travaillons ensemble
 
-- SQL Server (T-SQL)  
-- Power BI  
-- Excel
-- Power Query
+Vous recrutez sur un poste à la croisée de l'IA et de la data, ou vous portez un projet d'assistant documentaire ou de pilotage métier ? Dites-moi ce que votre équipe cherche à comprendre, quelles données elle utilise et ce qu'elle voudrait pouvoir décider.
 
-#### Limites du projet
-
-- Le fichier source des radars ne contient pas directement la commune  
-- L’enrichissement repose sur une **approximation géographique (commune la plus proche)**  
-- Certaines valeurs sont manquantes ou non exploitables (ex : VMA)  
-- Les correspondances géographiques ne sont pas garanties à 100 %
-
-#### Compétences démontrées
-
-- Manipulation de données open data  
-- Nettoyage de données réelles imparfaites  
-- Enrichissement des données via une logique de rapprochement géographique  
-- Construction d’un flux de transformation des données (import, nettoyage, enrichissement, analyse)
-- Transformation de données brutes en outil décisionnel  
-
-
-**Projet :** [`projects/Analyse_des_radars_en_France/`](projects/Analyse_des_radars_en_France/)
-
-## BoutiqueFR Analytics, Analyse e-commerce
-
-Projet d’analyse décisionnelle construit à partir d’une base e-commerce fictive BoutiqueFR, dans le but de simuler une mission réelle de Data Analyst en entreprise.
-
-Le projet couvre l’ensemble de la chaîne analytique :
-
-- Contrôle qualité des données en SQL
-- Vérification de cohérence métier
-- Création de vues analytiques
-- Modélisation BI basée sur un **Star Schema étendu**, avec une table de faits principale (ventes) et plusieurs tables de faits complémentaires (paiements, expéditions, stock).
-- Construction d’un modèle BI prêt pour Power BI
-- Création de KPIs business
-- Conception d’un dashboard décisionnel
-
-#### Analyses réalisées :
-- Analyse du chiffre d’affaires et de l’activité commerciale
-- Analyse des produits et catégories les plus performants
-- Analyse de l’utilisation des coupons promotionnels
-- Analyse des paiements et des statuts de transaction
-- Analyse logistique (transporteurs, frais de port, délais estimés)
-- Détection des produits en risque de rupture de stock
-
-#### Technologies utilisées :
-- SQL Server (T-SQL)
-- Power BI
-- Excel
-- Power Query
-
-**Projet** : [`projects/BoutiqueFR_Analytics/`](projects/BoutiqueFR_Analytics/)
-
-##  OpenMedic (2019–2024), Analyse de la consommation d’antibiotiques  
-Analyse complète de la consommation d’antibiotiques en France à partir des données OpenMedic.  
-Inclut : nettoyage, EDA, visualisations avancées, tendances annuelles et insights métiers.
-
-**Projet :** [`projects/openmedic/`](projects/openmedic/)  
-
-##  Call Center Performance Analysis  
-Analyse décisionnelle de la performance d’un centre d’appels externalisé (2018–2021).  
-
-Inclut :  
-- Nettoyage et transformation des données (Power Query)  
-- Modélisation relationnelle (schéma en étoile)  
-- Création de KPIs et mesures DAX  
-- Analyse du SLA (Service Level Agreement)  
-- Analyse des revenus par appel  
-- Évaluation de la performance des managers et équipes  
-- Dashboard exécutif orienté pilotage stratégique 
-
-**Projet :** [`projects/Call_Center_Performance_Analysis/`](projects/Call_Center_Performance_Analysis/)  
-
----
-
-## Auteur  
-**Wilfried YA. WYN Analytics**  
-Data Analyst • SQL • Python • Excel • Power BI 
+[Me contacter via WYN Group](https://www.wyngroup.fr/contact) · [Découvrir WYN Group](https://www.wyngroup.fr/)
