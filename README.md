@@ -1,8 +1,22 @@
-# Wilfried YA | IA appliquée et analyse de données
+# Wilfried YA | IA appliquée, logiciels métier et analyse de données
 
 Je conçois des assistants qui répondent à partir des documents d'une équipe et des outils qui l'aident à comprendre ses chiffres. J'aime pouvoir montrer d'où vient une réponse, qu'elle s'appuie sur un passage de documentation, une requête SQL ou un indicateur Power BI.
 
-[IA documentaire et orchestration](#ia-documentaire-et-orchestration) · [Parycy](#parycy) · [Études de cas](#quatre-études-de-cas) · [Contact](#travaillons-ensemble)
+[Galerie des 23 réalisations](galerie/README.md) · [IA documentaire et orchestration](#ia-documentaire-et-orchestration) · [Études de cas BI](#quatre-études-de-cas) · [Contact](#travaillons-ensemble)
+
+## Les projets en images
+
+| WYN Analytics · Comparer les revenus par région | Veltiko Studio · Préparer un panier en caisse |
+| --- | --- |
+| [![Éditeur de graphique dans WYN Analytics](galerie/captures/analytics.webp)](galerie/README.md#wyn-analytics) | [![Caisse de démonstration de Veltiko](galerie/captures/veltiko.webp)](galerie/README.md#veltiko-studio) |
+| **WYNPDF · Extraire un tableau vers Excel** | **Quotileo · Organiser sa journée** |
+| [![Contrôle des cellules avant export dans WYNPDF](galerie/captures/pdf.webp)](galerie/README.md#wynpdf) | [![Budget, tâches et agenda dans Quotileo](galerie/captures/quotileo.webp)](galerie/README.md#quotileo) |
+
+- **IA, données et automatisation** · [BI Copilot Studio](galerie/README.md#bi-copilot-studio) · [WYN DevHub](galerie/README.md#wyn-devhub) · [WYN Analytics](galerie/README.md#wyn-analytics) · [WYN Prospect](galerie/README.md#wyn-prospect)
+- **Commerce et gestion** · [Parycy](galerie/README.md#parycy) · [Veltiko Studio](galerie/README.md#veltiko-studio) · [CashPilot](galerie/README.md#cashpilot) · [RelancePro](galerie/README.md#relancepro) · [WYN Copilote](galerie/README.md#wyn-copilote) · [WYN Cockpit](galerie/README.md#wyn-cockpit) · [CIVOREA](galerie/README.md#civorea) · [WYN Group](galerie/README.md#wyn-group)
+- **Vie quotidienne** · [Quotileo](galerie/README.md#quotileo) · [Toutipres](galerie/README.md#toutipres) · [Roue interactive des émotions](galerie/README.md#roue-interactive-des-émotions)
+- **Documents, vidéo et outils du poste** · [WYNPDF](galerie/README.md#wynpdf) · [Wyn Video](galerie/README.md#wyn-video) · [WYN Vault](galerie/README.md#wyn-vault) · [Espace ordinateur](galerie/README.md#espace-ordinateur)
+- **Jeux, apprentissage et animation** · [Mon Premier PC](galerie/README.md#mon-premier-pc) · [L’Atlas des lucioles](galerie/README.md#latlas-des-lucioles) · [Rallye Panache](galerie/README.md#rallye-panache) · [Le Gardien de l’Étoile Magique](galerie/README.md#le-gardien-de-létoile-magique)
 
 ## IA documentaire et orchestration
 
@@ -46,9 +60,13 @@ J'ai préparé six années de données de l'Assurance Maladie dans Python pour c
 
 Pour un directeur régional, j'ai construit un rapport Power BI qui rapproche volume d'appels, temps d'attente et niveau de service. Les mesures DAX et les filtres permettent de comparer les sites et les équipes, puis d'approfondir un écart. [Explorer le projet](projects/Call_Center_Performance_Analysis/) · [Voir le tableau de bord du service client](projects/Call_Center_Performance_Analysis/Images/Vision_globale_du_service_client.png)
 
+[![Vue globale du service client dans le rapport Power BI](projects/Call_Center_Performance_Analysis/Images/Vision_globale_du_service_client.png)](projects/Call_Center_Performance_Analysis/Images/Vision_globale_du_service_client.png)
+
 ### Radars fixes | Quels territoires sont les plus équipés ?
 
 Un département très peuplé peut compter beaucoup de radars. J'ai enrichi les coordonnées en SQL et rapporté les effectifs à la population pour que le lecteur puisse comparer les territoires selon les deux critères. [Explorer le projet](projects/Analyse_des_radars_en_France/) · [Voir l'analyse territoriale](projects/Analyse_des_radars_en_France/5_images/3-Analyse_territoriale.png)
+
+[![Analyse territoriale des radars fixes par département](projects/Analyse_des_radars_en_France/5_images/3-Analyse_territoriale.png)](projects/Analyse_des_radars_en_France/5_images/3-Analyse_territoriale.png)
 
 **Accès par outil** · [SQL](sql/) · [Python](python/) · [Power BI](powerbi/)
 
