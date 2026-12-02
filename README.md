@@ -138,11 +138,13 @@ J’ai conçu le site avec Next.js et TypeScript. Les pages de Parycy, CashPilot
 
 ### Quotileo
 
-Quotileo est une application installable d’organisation personnelle et familiale. Elle réunit agenda, budget, tâches, courses, repas et démarches sur ordinateur et téléphone. La recherche et les favoris donnent rapidement accès aux fonctions utilisées au quotidien.
+Quotileo est une application installable d’organisation personnelle et familiale. Depuis l’accueil « Mon quotidien », l’utilisateur peut organiser sa journée, préparer ses courses ou noter une dépense. Le parcours « Aidez-moi à choisir » l’oriente vers le bon outil selon ce qu’il souhaite faire ou acheter.
 
-J’ai conçu un stockage local et un mode hors ligne pour les fonctions personnelles, avec export et restauration des données. Dans le module courses, le comparateur convertit les prix à la même unité pour permettre de comparer des produits de quantités différentes.
+J’ai organisé les 14 services en trois rubriques qui couvrent la vie quotidienne, les démarches et conseils, ainsi que l’entraide et la proximité. Le catalogue et son filtre par thème restent accessibles depuis la navigation. Les fonctions personnelles, comme le budget, l’agenda et les listes de courses, s’utilisent sans compte et restent disponibles hors ligne. Les données sont enregistrées sur l’appareil, avec export et restauration de sauvegarde.
 
-[![Catalogue des 14 services de Quotileo avec son logo, sa navigation et ses catégories](galerie/captures/quotileo.webp)](galerie/captures/quotileo.webp?raw=1)
+[![Catalogue des 14 services de Quotileo, classés dans les trois rubriques](galerie/captures/quotileo.webp)](galerie/captures/quotileo.webp?raw=1)
+
+[Voir l’accueil Mon quotidien et ses trois accès directs](galerie/captures/quotileo-accueil.webp?raw=1) · [Voir le parcours Aidez-moi à choisir](galerie/captures/quotileo-choisir.webp?raw=1)
 
 ### Toutipres
 
