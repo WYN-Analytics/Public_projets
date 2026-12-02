@@ -1,6 +1,10 @@
 # Wilfried YA | IA appliquée, logiciels métier et analyse de données
 
-Je développe des assistants IA, des applications de données et des logiciels métier. Mon travail va de la règle de calcul ou du parcours utilisateur jusqu’au logiciel que l’on peut essayer. En IA, je travaille sur le **RAG**, l’**orchestration** de modèles et d’outils, et la vérification des réponses. Côté données, je conçois des chaînes d’import et de transformation, des indicateurs SQL et des restitutions dans Power BI ou dans l’application.
+Je conçois et développe des **assistants IA, des chaînes de traitement de données et des logiciels métier**. Je prends en charge le parcours complet, de la modélisation des données et des règles métier à l’interface. Une équipe peut ainsi interroger ses données, vérifier l’origine d’une réponse et retrouver le calcul qui a produit un indicateur.
+
+- **IA appliquée et orchestration.** Je conçois des assistants RAG qui s’appuient sur les documents sources. Dans BI Copilot Studio, j’orchestre le passage d’une question métier à une requête SQL ou DAX, son exécution via le connecteur adapté et la lecture du résultat. [Voir BI Copilot Studio](#bi-copilot-studio)
+- **Data engineering et BI.** Dans WYN Analytics, j’ai conçu des pipelines de transformation versionnés qui génèrent du code Python Pandas et peuvent être rejoués sur de nouveaux fichiers. Mes études Power BI montrent également mon travail sur la qualité des données, la modélisation SQL et les mesures DAX. [Voir WYN Analytics](#wyn-analytics) · [Voir mes études BI](#quatre-études-de-cas)
+- **Logiciels métier.** Avec Parycy, j’ai construit un SaaS qui relie le contrôle des imports Excel et CSV au suivi du chiffre d’affaires et de la rentabilité par boutique. Le commerçant peut partir de ses fichiers de ventes, comparer ses canaux et retrouver les résultats dans ses rapports. [Voir Parycy](#parycy)
 
 [Mes projets](#mes-projets) · [IA documentaire et orchestration](#ia-documentaire-et-orchestration) · [Études de cas BI](#quatre-études-de-cas) · [Contact](#travaillons-ensemble)
 
