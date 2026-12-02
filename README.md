@@ -6,7 +6,15 @@ Je conçois et développe des **assistants IA, des chaînes de traitement de don
 - **Data engineering et BI.** Dans WYN Analytics, j’ai conçu des pipelines de transformation versionnés qui génèrent du code Python Pandas et peuvent être rejoués sur de nouveaux fichiers. Mes études Power BI montrent également mon travail sur la qualité des données, la modélisation SQL et les mesures DAX. [Voir WYN Analytics](#wyn-analytics) · [Voir mes études BI](#quatre-études-de-cas)
 - **Logiciels métier.** Avec Parycy, j’ai construit un SaaS qui relie le contrôle des imports Excel et CSV au suivi du chiffre d’affaires et de la rentabilité par boutique. Le commerçant peut partir de ses fichiers de ventes, comparer ses canaux et retrouver les résultats dans ses rapports. [Voir Parycy](#parycy)
 
-[Mes projets](#mes-projets) · [IA documentaire et orchestration](#ia-documentaire-et-orchestration) · [Études de cas BI](#quatre-études-de-cas) · [Contact](#travaillons-ensemble)
+[Sites en ligne](#sites-et-applications-en-ligne) · [Mes projets](#mes-projets) · [IA documentaire et orchestration](#ia-documentaire-et-orchestration) · [Études de cas BI](#quatre-études-de-cas) · [Contact](#travaillons-ensemble)
+
+## Sites et applications en ligne
+
+- **Parycy** - Analyse des ventes et de la rentabilité pour les commerces. [Visiter le site officiel](https://www.parycy.fr/)
+- **Veltiko Studio** - Caisse de démonstration pour boutique et bar. [Ouvrir l’application](https://veltiko.wyngroup.fr/)
+- **Toutipres** - Outils de recherche locale et services du quotidien. [Utiliser Toutipres](https://www.toutipres.fr/)
+- **Roue interactive des émotions** - Explorer les émotions dans le navigateur. [Essayer la roue](https://willya336.github.io/Gestion_des_emotions/)
+- **WYN Group** - Présentation de mes prestations et logiciels, dont CashPilot et RelancePro. [Visiter WYN Group](https://www.wyngroup.fr/) · [Fiche CashPilot](https://www.wyngroup.fr/logiciels/cashpilot) · [Fiche RelancePro](https://www.wyngroup.fr/logiciels/relancepro)
 
 ## Mes projets
 
@@ -56,15 +64,19 @@ Le suivi tient compte du canal. Une acceptation par le serveur de messagerie et 
 
 ### Parycy
 
+[Visiter le site officiel](https://www.parycy.fr/) · [Se connecter à Parycy](https://www.parycy.fr/auth/connexion)
+
 Un commerçant peut disposer de plusieurs exports de ventes et avoir du mal à comparer ses périodes ou à expliquer une baisse de chiffre d’affaires. Avec Parycy, j’ai relié l’import CSV ou Excel, la préparation des données, les indicateurs SQL et leur restitution dans les écrans de pilotage et les rapports. Les règles d’accès dans PostgreSQL isolent les données de chaque boutique.
 
-Le copilote métier s’appuie sur les signaux déjà calculés pour la boutique et la période choisies. Il peut expliquer un indicateur, faire ressortir un risque ou demander une précision si la question est ambiguë. [Ouvrir le site officiel de Parycy](https://www.parycy.fr/)
+Le copilote métier s’appuie sur les signaux déjà calculés pour la boutique et la période choisies. Il peut expliquer un indicateur, faire ressortir un risque ou demander une précision si la question est ambiguë.
 
 [![Page d’accueil du site officiel parycy.fr sur ordinateur](galerie/captures/parycy.webp)](galerie/captures/parycy.webp?raw=1)
 
 [Ouvrir la capture de la page Solutions](galerie/captures/parycy-solutions.webp?raw=1) · [Consulter la page Solutions sur parycy.fr](https://www.parycy.fr/solutions)
 
 ### Veltiko Studio
+
+[Ouvrir Veltiko Studio](https://veltiko.wyngroup.fr/)
 
 Dans une boutique ou un bar, l’encaissement doit rester rapide alors que le propriétaire doit pouvoir suivre les stocks, les taxes et les droits des salariés. J’ai conçu Veltiko Studio avec deux interfaces pour ces usages. Le salarié accède à la caisse de son établissement et sélectionne, saisit ou scanne les articles. Sur la partie gestion, le propriétaire choisit les accès par rôle et par établissement.
 
@@ -114,9 +126,11 @@ La difficulté est de rendre la circulation lisible tout en respectant les péri
 
 ### WYN Group
 
+[Visiter WYN Group](https://www.wyngroup.fr/)
+
 Le site WYN Group permet à un commerçant ou à une petite entreprise de partir d’un problème concret, comme le suivi des ventes ou les factures en retard, puis de trouver le logiciel ou la prestation qui lui correspond. J’ai organisé les pages de Parycy, CashPilot et RelancePro autour de l’usage, des fonctionnalités et de la prise de contact.
 
-Le socle Next.js et TypeScript réutilise la même structure de navigation et de présentation pour les offres. Chaque produit conserve sa page et ses exemples. Ce travail montre comment je rends un logiciel métier compréhensible pour des personnes qui le découvrent en ligne. [Visiter WYN Group](https://www.wyngroup.fr/)
+Le socle Next.js et TypeScript réutilise la même structure de navigation et de présentation pour les offres. Chaque produit conserve sa page et ses exemples. Ce travail montre comment je rends un logiciel métier compréhensible pour des personnes qui le découvrent en ligne.
 
 [![Accueil du site public WYN Group](galerie/captures/wyn-group.webp)](galerie/captures/wyn-group.webp?raw=1)
 
@@ -132,17 +146,21 @@ Dans le comparateur de courses, deux emballages de tailles différentes devienne
 
 ### Toutipres
 
+[Utiliser Toutipres](https://www.toutipres.fr/) · [Voir les outils en images](galerie/toutipres.md)
+
 Toutipres regroupe des recherches locales et des informations pratiques comme les parkings, les prix du carburant et les rappels de produits. J’ai conçu des formulaires qui reprennent les critères utiles à chaque recherche et présentent le résultat sous forme de fiche, de liste ou de carte selon le besoin. Les liens vers les sources permettent de vérifier un résultat ou de poursuivre une démarche.
 
-La qualité des informations fait partie du produit. Une station peut rester utile sur une carte même si son prix est ancien ou si le carburant est en rupture. Ces états apparaissent dans le résultat. Le catalogue présente les 23 outils avec leurs illustrations. La galerie dédiée permet d’ouvrir les écrans sur ordinateur, dont une recherche RappelConso avec ses résultats. [Parcourir les écrans de Toutipres](galerie/toutipres.md) · [Ouvrir Toutipres](https://www.toutipres.fr/)
+La qualité des informations fait partie du produit. Une station peut rester utile sur une carte même si son prix est ancien ou si le carburant est en rupture. Ces états apparaissent dans le résultat. Le catalogue présente les 23 outils avec leurs illustrations. La galerie dédiée permet d’ouvrir les écrans sur ordinateur, dont une recherche RappelConso avec ses résultats.
 
 [![Catalogue complet des 23 outils de Toutipres, avec leurs illustrations](galerie/captures/toutipres.webp)](galerie/captures/toutipres.webp?raw=1)
 
 ### Roue interactive des émotions
 
+[Essayer la roue](https://willya336.github.io/Gestion_des_emotions/) · [Voir le code public](https://github.com/Willya336/Gestion_des_emotions)
+
 Parler de ce que l’on ressent commence parfois par trouver le bon mot. J’ai transformé la roue des émotions en une page interactive. La sélection sur l’illustration affiche une définition, un contexte d’utilisation, un exemple et l’intensité du ressenti. L’illustration reste visible pendant la lecture pour permettre de comparer plusieurs émotions.
 
-La page tient dans un fichier HTML autonome qui intègre son illustration. Elle peut être ouverte en classe ou à la maison sans installation et reste utilisable hors connexion. [Essayer la roue](https://willya336.github.io/Gestion_des_emotions/) · [Voir le code public](https://github.com/Willya336/Gestion_des_emotions)
+La page tient dans un fichier HTML autonome qui intègre son illustration. Elle peut être ouverte en classe ou à la maison sans installation et reste utilisable hors connexion.
 
 [![Roue des émotions et panneau d’explication](galerie/captures/emotions.webp)](galerie/captures/emotions.webp?raw=1)
 
@@ -233,27 +251,37 @@ Le lecteur peut vérifier la règle dans le script d’enrichissement géographi
 
 ## Quatre études de cas
 
+Les fichiers `.pbix` se téléchargent et s’ouvrent dans Power BI Desktop. Les captures, le rapport PDF et les notebooks se consultent depuis GitHub.
+
 ### BoutiqueFR | Quelles ventes font le chiffre d'affaires ?
 
-Sur une boutique fictive, j’ai commencé par contrôler en SQL les doublons, les clés orphelines et les incohérences financières. J’ai ensuite construit un modèle en étoile avec des tables de faits distinctes pour les ventes, les paiements, les expéditions et le stock. Les dimensions communes permettent de passer de la synthèse commerciale au détail des produits, des clients ou des livraisons. [Explorer le projet](projects/BoutiqueFR_Analytics/) · [Lire les requêtes de calcul des indicateurs](projects/BoutiqueFR_Analytics/2_sql/04_requetes_kpi.sql)
+[Télécharger le rapport Power BI](projects/BoutiqueFR_Analytics/3_powerbi/BoutiqueFR.pbix?raw=1) · [Explorer le projet](projects/BoutiqueFR_Analytics/)
+
+Sur une boutique fictive, j’ai commencé par contrôler en SQL les doublons, les clés orphelines et les incohérences financières. J’ai ensuite construit un modèle en étoile avec des tables de faits distinctes pour les ventes, les paiements, les expéditions et le stock. Les dimensions communes permettent de passer de la synthèse commerciale au détail des produits, des clients ou des livraisons. [Lire les requêtes de calcul des indicateurs](projects/BoutiqueFR_Analytics/2_sql/04_requetes_kpi.sql)
 
 [![Tableau de bord Power BI de BoutiqueFR présentant la synthèse commerciale](projects/BoutiqueFR_Analytics/5_images/02-Vue_d_ensemble_commerciale.png)](projects/BoutiqueFR_Analytics/5_images/02-Vue_d_ensemble_commerciale.png)
 
 ### OpenMedic | Comment évolue la consommation d'antibiotiques en France ?
 
-J’ai préparé six années de données de l’Assurance Maladie avec Python et Pandas. Le notebook documente le filtrage des antibiotiques, le traitement des valeurs manquantes et la construction du fichier d’analyse. Les visualisations permettent de comparer la trajectoire de chaque classe entre 2019 et 2024 et de repérer les années qui demandent un examen plus détaillé. [Explorer le projet](projects/openmedic/) · [Ouvrir le notebook de préparation](projects/openmedic/01_exploration_nettoyage_OPEN_MEDIC_2019_2024.ipynb)
+[Lire le rapport PDF](projects/openmedic/Rapport/RAPPORT_FINAL_WYN.pdf) · [Télécharger le rapport Power BI](projects/openmedic/PowerBI/Dashboard_Open_medic_WYN.pbix?raw=1) · [Ouvrir le notebook de préparation](projects/openmedic/01_exploration_nettoyage_OPEN_MEDIC_2019_2024.ipynb) · [Ouvrir le notebook de visualisation](projects/openmedic/02_visualisation.ipynb)
+
+J’ai préparé six années de données de l’Assurance Maladie avec Python et Pandas. Le notebook documente le filtrage des antibiotiques, le traitement des valeurs manquantes et la construction du fichier d’analyse. Les visualisations permettent de comparer la trajectoire de chaque classe entre 2019 et 2024 et de repérer les années qui demandent un examen plus détaillé. [Explorer le projet](projects/openmedic/)
 
 [![Vue globale du rapport OpenMedic sur les antibiotiques en France](projects/openmedic/Images/Vision_globale.png)](projects/openmedic/Images/Vision_globale.png)
 
 ### Centre d'appels | Quand le service atteint-il ses objectifs ?
 
-Pour un directeur régional, j’ai conçu un rapport Power BI qui relie l’activité du service, les revenus et la performance des équipes. Après la préparation dans Power Query, le modèle relationnel et les mesures DAX permettent d’examiner ensemble le volume traité et le temps d’attente. Le lecteur part de la synthèse et peut isoler un site, un manager ou un type d’appel pour approfondir l’écart. [Explorer le projet](projects/Call_Center_Performance_Analysis/) · [Voir le tableau de bord du service client](projects/Call_Center_Performance_Analysis/Images/Vision_globale_du_service_client.png)
+[Télécharger le rapport Power BI](projects/Call_Center_Performance_Analysis/Dashboard_Call_Center_Performance_Analysis_WYN.pbix?raw=1) · [Explorer le projet](projects/Call_Center_Performance_Analysis/)
+
+Pour un directeur régional, j’ai conçu un rapport Power BI qui relie l’activité du service, les revenus et la performance des équipes. Après la préparation dans Power Query, le modèle relationnel et les mesures DAX permettent d’examiner ensemble le volume traité et le temps d’attente. Le lecteur part de la synthèse et peut isoler un site, un manager ou un type d’appel pour approfondir l’écart.
 
 [![Vue globale du service client dans le rapport Power BI](projects/Call_Center_Performance_Analysis/Images/Vision_globale_du_service_client.png)](projects/Call_Center_Performance_Analysis/Images/Vision_globale_du_service_client.png)
 
 ### Radars fixes | Quels territoires sont les plus équipés ?
 
-J’ai enrichi les coordonnées des radars en SQL pour permettre une comparaison par territoire. La jointure répète la population du département sur chaque ligne de radar. J’ai donc écrit une mesure DAX qui compte cette population une seule fois par département avant de calculer le ratio. La vue d’ensemble rassemble la carte, les indicateurs clés, la répartition des radars et les limites des données. [Explorer le projet](projects/Analyse_des_radars_en_France/) · [Ouvrir la vue d’ensemble](projects/Analyse_des_radars_en_France/5_images/2-Vue_d_ensemble.png)
+[Télécharger le rapport Power BI](projects/Analyse_des_radars_en_France/3_powerbi/dashboard_radars.pbix?raw=1) · [Explorer le projet](projects/Analyse_des_radars_en_France/)
+
+J’ai enrichi les coordonnées des radars en SQL pour permettre une comparaison par territoire. La jointure répète la population du département sur chaque ligne de radar. J’ai donc écrit une mesure DAX qui compte cette population une seule fois par département avant de calculer le ratio. La vue d’ensemble rassemble la carte, les indicateurs clés, la répartition des radars et les limites des données.
 
 [![Vue d’ensemble des radars fixes en France avec les indicateurs, la carte et les répartitions](projects/Analyse_des_radars_en_France/5_images/2-Vue_d_ensemble.png)](projects/Analyse_des_radars_en_France/5_images/2-Vue_d_ensemble.png)
 
