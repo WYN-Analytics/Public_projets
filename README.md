@@ -54,9 +54,11 @@ Le suivi tient compte du canal. Une acceptation par le serveur de messagerie et 
 
 Un commerçant peut disposer de plusieurs exports de ventes et avoir du mal à comparer ses périodes ou à expliquer une baisse de chiffre d’affaires. Avec Parycy, j’ai relié l’import CSV ou Excel, la préparation des données, les indicateurs SQL et leur restitution dans les écrans de pilotage et les rapports. Les règles d’accès dans PostgreSQL isolent les données de chaque boutique.
 
-Le copilote métier s’appuie sur les signaux déjà calculés pour la boutique et la période choisies. Il peut expliquer un indicateur, faire ressortir un risque ou demander une précision si la question est ambiguë. La démonstration interactive montre par exemple comment examiner la répartition des ventes par canal puis passer à la rentabilité. [Essayer la démonstration](https://www.parycy.fr/#demonstration)
+Le copilote métier s’appuie sur les signaux déjà calculés pour la boutique et la période choisies. Il peut expliquer un indicateur, faire ressortir un risque ou demander une précision si la question est ambiguë. [Ouvrir le site officiel de Parycy](https://www.parycy.fr/)
 
-[![Espace de démonstration interactif de Parycy sur ordinateur](galerie/captures/parycy.webp)](galerie/captures/parycy.webp?raw=1)
+[![Page d’accueil du site officiel parycy.fr sur ordinateur](galerie/captures/parycy.webp)](galerie/captures/parycy.webp?raw=1)
+
+[Ouvrir la capture de la page Solutions](galerie/captures/parycy-solutions.webp?raw=1) · [Consulter la page Solutions sur parycy.fr](https://www.parycy.fr/solutions)
 
 ### Veltiko Studio
 
