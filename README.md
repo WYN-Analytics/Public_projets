@@ -6,12 +6,12 @@ Je développe des assistants IA, des applications de données et des logiciels m
 
 ## Mes projets
 
-Les 23 logiciels et créations sont présentés ci-dessous, avec leur fiche et leurs captures. Les [quatre études de cas BI](#quatre-études-de-cas) donnent aussi accès aux rapports et au code public.
+Les 22 logiciels et créations sont présentés ci-dessous, avec leur fiche et leurs captures. Les [quatre études de cas BI](#quatre-études-de-cas) donnent aussi accès aux rapports et au code public.
 
 - **[IA, données et automatisation](#ia-données-et-automatisation)**  [BI Copilot Studio](#bi-copilot-studio) · [WYN DevHub](#wyn-devhub) · [WYN Analytics](#wyn-analytics) · [WYN Prospect](#wyn-prospect)
 - **[Commerce et gestion](#commerce-et-gestion)**  [Parycy](#parycy) · [Veltiko Studio](#veltiko-studio) · [CashPilot](#cashpilot) · [RelancePro](#relancepro) · [WYN Copilote](#wyn-copilote) · [WYN Cockpit](#wyn-cockpit) · [CIVOREA](#civorea) · [WYN Group](#wyn-group)
 - **[Vie quotidienne](#vie-quotidienne)**  [Quotileo](#quotileo) · [Toutipres](#toutipres) · [Roue interactive des émotions](#roue-interactive-des-émotions)
-- **[Documents, vidéo et outils du poste](#documents-vidéo-et-outils-du-poste)**  [WYNPDF](#wynpdf) · [Wyn Video](#wyn-video) · [WYN Vault](#wyn-vault) · [Espace ordinateur](#espace-ordinateur)
+- **[Documents, vidéo et outils du poste](#documents-vidéo-et-outils-du-poste)**  [WYNPDF](#wynpdf) · [Wyn Video](#wyn-video) · [WYN Vault](#wyn-vault)
 - **[Jeux, apprentissage et animation](#jeux-apprentissage-et-animation)**  [Mon Premier PC](#mon-premier-pc) · [L’Atlas des lucioles](#latlas-des-lucioles) · [Rallye Panache](#rallye-panache) · [Le Gardien de l’Étoile Magique](#le-gardien-de-létoile-magique)
 
 ## IA, données et automatisation
@@ -172,14 +172,6 @@ La sauvegarde fait partie du parcours de modification. Sur Windows, le coffre ro
 
 [![Liste et fiche des ressources fictives dans WYN Vault en thème clair](galerie/captures/vault-infrastructure.webp)](galerie/captures/vault-infrastructure.webp?raw=1)
 
-### Espace ordinateur
-
-Les compilations et installateurs successifs occupent vite plusieurs gigaoctets. J’ai automatisé leur rétention avec PowerShell après validation de la nouvelle livraison. Le script distingue les produits et les dossiers, conserve les deux dernières versions validées et produit un plan consultable avant nettoyage.
-
-Les contrôles couvrent les nouvelles compilations incomplètes, les fichiers verrouillés et les chemins hors du périmètre attendu. Dans la capture, la simulation classe cinq versions fictives dans la visionneuse Windows. L’objectif est de libérer de l’espace tout en préservant les versions nécessaires à une reprise.
-
-[![Résultat de la simulation sur cinq versions dans la visionneuse Windows](galerie/captures/espace.webp)](galerie/captures/espace.webp?raw=1)
-
 ## Jeux, apprentissage et animation
 
 ### Mon Premier PC
@@ -231,7 +223,7 @@ Prenons une question que pourrait poser le lecteur de mon étude sur les radars 
 
 > Le fichier d'origine donne les coordonnées du radar. Pour construire la carte, j'ai associé chaque radar à la commune dont le centre est le plus proche selon le calcul du script SQL. Près d'une limite communale, ce rattachement peut différer de la commune administrative réelle.
 
-Le lecteur peut vérifier la règle directement dans le [script d'enrichissement géographique](projects/Analyse_des_radars_en_France/2_sql/04_enrichissement_geographique.sql) et en voir l'application dans la [vue territoriale](projects/Analyse_des_radars_en_France/5_images/3-Analyse_territoriale.png).
+Le lecteur peut vérifier la règle dans le script d’enrichissement géographique. La vue d’ensemble du rapport signale cette approximation dans le bloc « Qualité des données ». [Lire le script SQL](projects/Analyse_des_radars_en_France/2_sql/04_enrichissement_geographique.sql) · [Voir la vue d’ensemble](projects/Analyse_des_radars_en_France/5_images/2-Vue_d_ensemble.png)
 
 ## Quatre études de cas
 
@@ -255,9 +247,9 @@ Pour un directeur régional, j’ai conçu un rapport Power BI qui relie l’act
 
 ### Radars fixes | Quels territoires sont les plus équipés ?
 
-J’ai enrichi les coordonnées des radars en SQL pour permettre une comparaison par territoire. La jointure répète la population du département sur chaque ligne de radar. J’ai donc écrit une mesure DAX qui compte cette population une seule fois par département avant de calculer le ratio. Le lecteur peut ainsi comparer les volumes bruts et les effectifs rapportés à la population. [Explorer le projet](projects/Analyse_des_radars_en_France/) · [Voir l’analyse territoriale](projects/Analyse_des_radars_en_France/5_images/3-Analyse_territoriale.png)
+J’ai enrichi les coordonnées des radars en SQL pour permettre une comparaison par territoire. La jointure répète la population du département sur chaque ligne de radar. J’ai donc écrit une mesure DAX qui compte cette population une seule fois par département avant de calculer le ratio. La vue d’ensemble rassemble la carte, les indicateurs clés, la répartition des radars et les limites des données. [Explorer le projet](projects/Analyse_des_radars_en_France/) · [Ouvrir la vue d’ensemble](projects/Analyse_des_radars_en_France/5_images/2-Vue_d_ensemble.png)
 
-[![Analyse territoriale des radars fixes par département](projects/Analyse_des_radars_en_France/5_images/3-Analyse_territoriale.png)](projects/Analyse_des_radars_en_France/5_images/3-Analyse_territoriale.png)
+[![Vue d’ensemble des radars fixes en France avec les indicateurs, la carte et les répartitions](projects/Analyse_des_radars_en_France/5_images/2-Vue_d_ensemble.png)](projects/Analyse_des_radars_en_France/5_images/2-Vue_d_ensemble.png)
 
 **Accès par outil** · [SQL](sql/) · [Python](python/) · [Power BI](powerbi/)
 

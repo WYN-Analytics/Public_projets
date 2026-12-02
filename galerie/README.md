@@ -90,10 +90,6 @@ Toutes les descriptions et les captures sont réunies dans le portfolio. [Ouvrir
 
 [Voir la fiche et les captures](../README.md#wyn-vault)
 
-### Espace ordinateur
-
-[Voir la fiche et les captures](../README.md#espace-ordinateur)
-
 ## Jeux, apprentissage et animation
 
 [Voir la rubrique et ses captures](../README.md#jeux-apprentissage-et-animation)
