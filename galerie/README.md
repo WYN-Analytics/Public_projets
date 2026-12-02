@@ -2,31 +2,41 @@
 
 [Retour au portfolio](../README.md) · [LinkedIn](https://www.linkedin.com/in/wilfriedya) · [Contact WYN Group](https://www.wyngroup.fr/contact)
 
+Je conçois des outils qui rendent un travail complexe plus facile à vérifier. Selon le projet, cela passe par une requête consultable, un calcul reproductible, un brouillon révisable ou un historique des décisions. Les réalisations ci-dessous montrent comment ce principe se traduit dans l’analyse de données, l’IA et les logiciels métier.
+
 [IA, données et automatisation](#ia-données-et-automatisation) · [Commerce et gestion](#commerce-et-gestion) · [Vie quotidienne](#vie-quotidienne) · [Documents, vidéo et outils du poste](#documents-vidéo-et-outils-du-poste) · [Jeux, apprentissage et animation](#jeux-apprentissage-et-animation)
 
 ## IA, données et automatisation
 
 ### BI Copilot Studio
 
-Dans l’explorateur de BI Copilot Studio, une requête regroupe les ventes par région. Le schéma à gauche, la requête SQL et ses quatre lignes de résultat permettent de vérifier le calcul. Le copilote prend également en charge les questions métier et les sources DAX.
+Un responsable commercial veut comparer les ventes par région sans apprendre le langage de chaque outil BI. J’ai conçu une application Python qui fait passer la question métier d’un modèle de langage à un connecteur capable d’interroger la source. Un fichier CSV ou Excel, BigQuery et Power BI ont des schémas et des langages différents. La couche de connecteurs prend en charge ces différences et ramène un résultat exploitable dans une interface commune.
+
+L’explorateur permet de voir le schéma, de relire la requête exécutée et de contrôler le tableau avant de l’exporter. La capture montre cette étape de vérification sur un jeu de ventes de démonstration. C’est la partie que je veux rendre visible dans un copilote BI : le chemin qui mène de la question au chiffre.
 
 [![Explorateur SQL avec schéma des ventes et résultats pour quatre régions](captures/bi-copilot.webp)](captures/bi-copilot.webp?raw=1)
 
 ### WYN DevHub
 
-DevHub aide à préparer un projet pour le travail avec des assistants de développement. La vue « Assistants et conventions » indique quels fichiers de consignes sont reconnus par chaque outil et permet d’examiner un écart avant de le corriger.
+Lorsqu’une équipe utilise plusieurs assistants de développement, chacun doit retrouver les bonnes conventions et intervenir dans un périmètre défini. J’ai conçu DevHub comme un catalogue local Windows. L’utilisateur choisit les dossiers accessibles, examine les exclusions, puis autorise l’indexation. La recherche et l’historique des versions permettent ensuite de retrouver une consigne ou de comprendre pourquoi un fichier a évolué.
+
+Les écritures suivent un parcours distinct. Le plan indique le fichier concerné, la version attendue et les différences proposées. Il est examiné avant application, et le service Rust vérifie que la version correspond encore au plan. La vue « Assistants et conventions » montre comment les règles d’un projet sont reconnues par les différents outils. L’application assemble une interface Tauri et un moteur local Rust.
 
 [![Catalogue des conventions reconnues par les assistants de développement dans WYN DevHub](captures/devhub.webp)](captures/devhub.webp?raw=1)
 
 ### WYN Analytics
 
-Un analyste peut importer un fichier, contrôler ses colonnes, enchaîner des transformations puis exporter le résultat. Le parcours garde la trace des étapes. Ici, le graphique permet de comparer les revenus par région avant l’export.
+Un nettoyage réalisé une fois dans un tableur devient difficile à reproduire quand le fichier suivant arrive. J’ai construit WYN Analytics autour d’un pipeline versionné. L’analyste importe ses données, contrôle les types et la qualité des colonnes, puis enregistre ses transformations dans un projet. Il peut revenir sur une étape, reprendre l’analyse et exporter le résultat avec le code Python Pandas généré à partir du pipeline.
+
+Le moteur Python gère les données et le projet, tandis que l’interface React permet de régler les opérations et d’en visualiser les effets. Le graphique de chiffre d’affaires par région illustre la dernière étape de ce travail. Il reste rattaché à un projet dont les réglages et transformations peuvent être retrouvés.
 
 [![Configuration et aperçu d’un graphique de revenus par région](captures/analytics.webp)](captures/analytics.webp?raw=1)
 
 ### WYN Prospect
 
-WYN Prospect réunit les campagnes, les contacts et les relances dans un CRM local. Dans l’espace de démonstration, la liste des campagnes rapproche le canal choisi, le nombre d’envois et les réponses obtenues.
+WYN Prospect suit le travail qui commence quand on identifie une entreprise et se poursuit après la première prise de contact. L’utilisateur organise ses recherches, examine les sources des coordonnées, sélectionne les contacts à ajouter et prépare ses campagnes. J’ai conçu le parcours pour que la provenance d’une information et l’état du contact restent consultables pendant la qualification et la relecture.
+
+Le suivi tient compte du canal. Une acceptation par le serveur de messagerie et une livraison confirmée sur WhatsApp correspondent à des événements différents. Les campagnes, les messages à revoir et les envois programmés ont donc leurs propres états. La démonstration montre la vue consolidée avec des campagnes fictives et des envois simulés.
 
 [![Quatre campagnes fictives avec suivi des envois et des réponses par e-mail ou WhatsApp](captures/prospect.webp)](captures/prospect.webp?raw=1)
 
@@ -34,49 +44,65 @@ WYN Prospect réunit les campagnes, les contacts et les relances dans un CRM loc
 
 ### Parycy
 
-Parycy permet à un commerçant de passer d’un import de ventes à l’analyse de son activité. Sa démonstration interactive sur ordinateur permet de parcourir l’import, le pilotage, la rentabilité et les rapports. [Essayer la démonstration](https://www.parycy.fr/#demonstration)
+Un commerçant peut disposer de plusieurs exports de ventes et avoir du mal à comparer ses périodes ou à expliquer une baisse de chiffre d’affaires. Avec Parycy, j’ai relié l’import CSV ou Excel, la préparation des données, les indicateurs SQL et leur restitution dans les écrans de pilotage et les rapports. Les règles d’accès dans PostgreSQL isolent les données de chaque boutique.
+
+Le copilote métier s’appuie sur les signaux déjà calculés pour la boutique et la période choisies. Il peut expliquer un indicateur, faire ressortir un risque ou demander une précision si la question est ambiguë. La démonstration interactive montre par exemple comment examiner la répartition des ventes par canal puis passer à la rentabilité. [Essayer la démonstration](https://www.parycy.fr/#demonstration)
 
 [![Espace de démonstration interactif de Parycy sur ordinateur](captures/parycy.webp)](captures/parycy.webp?raw=1)
 
 ### Veltiko Studio
 
-Une caisse de démonstration pour boutique et bar, disponible en français et en espagnol. Le vendeur choisit ses articles, ajuste le panier et simule l’encaissement. La capture présente le parcours côté salarié.
+Dans une boutique ou un bar, l’encaissement doit rester rapide alors que le propriétaire doit pouvoir suivre les stocks, les taxes et les droits des salariés. J’ai conçu Veltiko Studio avec deux interfaces pour ces usages. Le salarié accède à la caisse de son établissement et sélectionne, saisit ou scanne les articles. Sur la partie gestion, le propriétaire choisit les accès par rôle et par établissement.
+
+Un ticket validé retire les ingrédients des lots de stock selon la recette du produit. Le catalogue et les ventes en attente disposent d’un mécanisme de synchronisation visible dans la caisse. La démonstration PWA, en français et en espagnol, permet de suivre le parcours avec des établissements, des articles et des paiements fictifs.
 
 [![Sélection des produits et panier en caisse](captures/veltiko.webp)](captures/veltiko.webp?raw=1)
 
 ### CashPilot
 
-Quelles factures arrivent à échéance et quels encaissements faut-il relancer ? Cette application Windows rassemble les échéances, les paiements et les prévisions pour préparer le suivi de trésorerie. [Voir la fiche WYN Group](https://www.wyngroup.fr/logiciels/cashpilot)
+CashPilot aide une petite entreprise à passer d’un tableau de factures à une liste d’encaissements à suivre. L’utilisateur importe ses données, rapproche les factures et les paiements, puis examine le reste à encaisser, les retards et les échéances. Ces informations alimentent les prévisions et permettent de préparer les relances à partir de la situation de chaque client.
+
+J’ai développé ce poste de travail avec Tauri, React et Rust, autour d’une base SQLite chiffrée sur l’ordinateur. Ce choix permet de consulter son suivi sans service distant. Les échanges externes, comme l’envoi par messagerie, interviennent quand l’utilisateur utilise cette intégration. [Voir la fiche WYN Group](https://www.wyngroup.fr/logiciels/cashpilot)
 
 [![Tableau de bord des encaissements et des relances avec les montants floutés](captures/cashpilot.webp)](captures/cashpilot.webp?raw=1)
 
 ### RelancePro
 
-Un responsable commercial prépare les relances de son équipe et vérifie les messages avant leur utilisation. La bibliothèque de RelancePro regroupe les modèles, leur état de validation et les contacts concernés dans un espace de démonstration. [Voir la fiche WYN Group](https://www.wyngroup.fr/logiciels/relancepro)
+RelancePro part d’un fichier de prospects et aboutit à une liste de relances que l’équipe peut vérifier. À l’import CSV ou Excel, l’application aide à repérer les doublons, les fiches incomplètes et les oppositions. Ces cas restent visibles dans les files de travail afin qu’un responsable puisse les traiter avant de décider de poursuivre une campagne.
+
+Le parcours associe le nettoyage des contacts, les modèles de message et leur validation. L’application Windows fonctionne en local avec React, Tauri et SQLite. Les intégrations de messagerie sont facultatives. La capture montre l’étape de préparation des modèles dans la démonstration, avec le statut des textes et les contacts concernés. [Voir la fiche WYN Group](https://www.wyngroup.fr/logiciels/relancepro)
 
 [![Bibliothèque de modèles de relance dans la session de démonstration de RelancePro](captures/relancepro.webp)](captures/relancepro.webp?raw=1)
 
 ### WYN Copilote
 
-WYN Copilote réunit clients, devis et factures pour le suivi d’une petite entreprise. Sur ordinateur, je retrouve un brouillon de facture de 449,98 €, son client et son statut avant de l’ouvrir ou de préparer une nouvelle facture.
+WYN Copilote est mon application de gestion quotidienne pour une petite entreprise. Elle relie les fiches clients, les devis, la facturation, les dépenses et le suivi des règlements. J’ai construit le parcours de facturation autour d’états explicites. Le brouillon permet de vérifier les lignes et les conditions, puis l’émission applique la série de numérotation prévue. La facture peut ensuite être retrouvée avec son échéance et son état d’encaissement.
+
+Laravel et Livewire portent les écrans et la logique métier. Les migrations, les tests de facturation et les procédures de sauvegarde font partie de la livraison. La capture montre un brouillon fictif dans le registre de facturation.
 
 [![Espace de facturation de WYN Copilote sur ordinateur](captures/copilote.webp)](captures/copilote.webp?raw=1)
 
 ### WYN Cockpit
 
-Pour suivre une mission de conseil, WYN Cockpit relie prospection, diagnostic, estimation du retour sur investissement et proposition. La vue de pilotage présente les montants du pipeline et des propositions avec des filtres par client, période et prestation.
+WYN Cockpit suit une mission de conseil de la première discussion au pilotage. Après avoir qualifié le prospect, je peux consigner le diagnostic et ses hypothèses, comparer la situation actuelle à un scénario amélioré, puis préparer une proposition avec les éléments déjà renseignés. Le calcul du retour sur investissement sert à étayer la discussion sur la mission.
+
+J’ai modélisé ces étapes dans PostgreSQL et construit l’interface avec Next.js et Supabase. Le tableau de pilotage rapproche les propositions, les missions et les gains estimés. Les filtres par client, période ou prestation permettent de passer d’une vue d’ensemble à un portefeuille précis.
 
 [![Vue Pilotage de l’activité avec filtres et indicateurs commerciaux](captures/cockpit.webp)](captures/cockpit.webp?raw=1)
 
 ### CIVOREA
 
-Dans un service administratif, le registre des courriers entrants permet de retrouver une enveloppe par référence et de suivre sa réception. Cette session de démonstration présente les expéditeurs, les destinataires et l’état de traitement des courriers.
+Un courrier physique continue de circuler après son enregistrement. Pour que chaque service sache s’il doit remettre, réceptionner ou traiter le pli, j’ai modélisé les passages entre l’accueil, le cabinet et les services destinataires. Le registre conserve la référence, l’affectation et les confirmations de réception. CIVOREA étend ce suivi au parapheur, à l’agenda et à la médiation.
+
+La difficulté est de rendre la circulation lisible tout en respectant les périmètres d’accès de chaque rôle. La recette couvre par exemple le passage d’un pli fictif de l’accueil à la direction avec une remise intermédiaire. L’intranet Python dispose d’une configuration SQLite pour la recette et d’un mode PostgreSQL pour un serveur central. La capture montre le registre de démonstration.
 
 [![Registre des courriers entrants dans CIVOREA avec dossiers fictifs et filtres](captures/civorea.webp)](captures/civorea.webp?raw=1)
 
 ### WYN Group
 
-Le site présente les prestations et les logiciels à travers leurs usages. Un visiteur peut parcourir les écrans d’un produit et prendre contact à partir de sa fiche. [Visiter WYN Group](https://www.wyngroup.fr/)
+Le site WYN Group permet à un commerçant ou à une petite entreprise de partir d’un problème concret, comme le suivi des ventes ou les factures en retard, puis de trouver le logiciel ou la prestation qui lui correspond. J’ai organisé les pages de Parycy, CashPilot et RelancePro autour de l’usage, des fonctionnalités et de la prise de contact.
+
+Le socle Next.js et TypeScript réutilise la même structure de navigation et de présentation pour les offres. Chaque produit conserve sa page et ses exemples. Ce travail montre comment je rends un logiciel métier compréhensible pour des personnes qui le découvrent en ligne. [Visiter WYN Group](https://www.wyngroup.fr/)
 
 [![Accueil du site public WYN Group](captures/wyn-group.webp)](captures/wyn-group.webp?raw=1)
 
@@ -84,19 +110,25 @@ Le site présente les prestations et les logiciels à travers leurs usages. Un v
 
 ### Quotileo
 
-Dans le module courses de Quotileo, je compare un produit à 2,40 € les 500 g avec un autre à 3,90 € le kilo. L’application ramène les deux prix au kilo et indique le choix le plus économique. Le menu donne aussi accès au budget, à l’agenda et aux repas.
+J’ai conçu Quotileo comme une application installable pour retrouver des tâches personnelles sur ordinateur ou téléphone : budget, agenda, courses, repas et démarches. La recherche et les favoris aident à accéder aux outils récurrents. Les saisies personnelles sont conservées dans le navigateur, et le service worker prépare l’utilisation hors ligne après une première ouverture.
+
+Dans le comparateur de courses, deux emballages de tailles différentes deviennent comparables par conversion du prix à la même unité. L’écran de démonstration montre les deux prix au kilo et leur écart. Le calcul répond ainsi à une décision concrète qu’on peut prendre devant un rayon.
 
 [![Comparaison de deux prix au kilo et résultat Produit B moins cher](captures/quotileo.webp)](captures/quotileo.webp?raw=1)
 
 ### Toutipres
 
-Toutipres rassemble des outils du quotidien. Dans le module RappelConso, une recherche sur « farine » affiche les produits concernés, le motif du rappel et un lien vers chaque fiche officielle. [Ouvrir Toutipres](https://www.toutipres.fr/)
+Toutipres regroupe des recherches locales et des informations pratiques comme les parkings, les prix du carburant et les rappels de produits. J’ai conçu des formulaires qui reprennent les critères utiles à chaque recherche et présentent le résultat sous forme de fiche, de liste ou de carte selon le besoin. Les liens vers les sources permettent de vérifier un résultat ou de poursuivre une démarche.
+
+La qualité des informations fait partie du produit. Une station peut rester utile sur une carte même si son prix est ancien ou si le carburant est en rupture. Ces états apparaissent dans le résultat. Pour RappelConso, la capture montre une recherche sur « farine » qui donne accès au motif et à la fiche officielle. [Ouvrir Toutipres](https://www.toutipres.fr/)
 
 [![Recherche du mot farine dans Toutipres avec le formulaire et la première fiche de rappel](captures/toutipres.webp)](captures/toutipres.webp?raw=1)
 
 ### Roue interactive des émotions
 
-La roue aide à mettre un mot sur un ressenti. En choisissant une émotion, on peut en explorer l’intensité, les combinaisons et un exemple concret. [Consulter le projet public](https://github.com/Willya336/Gestion_des_emotions)
+Parler de ce que l’on ressent commence parfois par trouver le bon mot. J’ai transformé la roue des émotions en une page interactive. La sélection sur l’illustration affiche une définition, un contexte d’utilisation, un exemple et l’intensité du ressenti. L’illustration reste visible pendant la lecture pour permettre de comparer plusieurs émotions.
+
+La page tient dans un fichier HTML autonome qui intègre son illustration. Elle peut être ouverte en classe ou à la maison sans installation et reste utilisable hors connexion. [Essayer la roue](https://willya336.github.io/Gestion_des_emotions/) · [Voir le code public](https://github.com/Willya336/Gestion_des_emotions)
 
 [![Roue des émotions et panneau d’explication](captures/emotions.webp)](captures/emotions.webp?raw=1)
 
@@ -104,25 +136,33 @@ La roue aide à mettre un mot sur un ressenti. En choisissant une émotion, on p
 
 ### WYNPDF
 
-WYNPDF permet de lire, annoter, modifier et convertir des documents sur Windows. Ici, le rapport de ventes reste visible à côté du panneau « Tous les outils ». On peut repérer les commandes d’export et de fusion tout en gardant le document sous les yeux. [Ouvrir la seconde capture en mode lecture](captures/pdf-document.webp?raw=1)
+Un tableau reçu en PDF doit parfois être repris dans Excel pour être filtré ou rapproché d’autres données. J’ai conçu WYNPDF pour garder une étape de contrôle entre la détection et l’export. La grille permet d’examiner et de corriger les cellules avant de générer le fichier. La capture montre cette étape du parcours.
 
-[![Fenêtre WYNPDF avec un rapport de démonstration et le panneau Tous les outils déployé](captures/pdf.webp)](captures/pdf.webp?raw=1)
+L’atelier Windows, développé en Python, réunit aussi le réagencement des pages, les annotations et la reconnaissance de texte. Les modifications courantes passent par une copie de travail et son historique. L’utilisateur peut reprendre une opération sur le document, et les fonctions de protection ou de signature produisent un fichier distinct.
+
+[![Aperçu des cellules détectées dans WYNPDF avant leur export vers Excel](captures/pdf.webp)](captures/pdf.webp?raw=1)
 
 ### Wyn Video
 
-Dans Wyn Video, les pistes permettent de synchroniser les images, les sous-titres et le son. Le moniteur affiche ici un plan du court-métrage Le Gardien de l’Étoile Magique à la position du curseur dans le montage.
+Je développe Wyn Video pour monter des séquences localement sur Windows. Le projet enregistre les médias, les coupes, les réglages et les pistes d’image, de son et de sous-titres. On peut déplacer le curseur, ajuster un raccord, modifier un titre ou extraire une piste audio, puis contrôler le résultat dans l’aperçu avant un export MP4.
+
+Le sujet technique qui m’intéresse ici est la cohérence entre ce que l’on règle sur la timeline et ce que le moteur rend. La position des sous-titres, la durée d’une transition et les niveaux du son doivent rester cohérents à la lecture comme à l’export. Le projet est en développement. La capture montre un montage pilote de court-métrage.
 
 [![Fenêtre de montage de Wyn Video avec un plan animé dans le moniteur et la timeline en dessous](captures/video.webp)](captures/video.webp?raw=1)
 
 ### WYN Vault
 
-WYN Vault conserve des fiches sensibles dans un coffre local. Sur Windows, la vue d’ensemble réunit projets, ressources techniques et échéances à surveiller. Le coffre de démonstration présenté ici contient des données fictives.
+WYN Vault est un coffre hors ligne pour Windows et Android. Je l’ai conçu pour organiser les accès et les ressources d’un projet, retrouver leurs échéances et déplacer un inventaire d’un appareil à l’autre. Le format chiffré KDBX s’appuie sur l’écosystème KeePass. Les fiches conservent leurs identifiants lors des mises à jour.
+
+La sauvegarde fait partie du parcours de modification. Sur Windows, le coffre rouvre le nouveau fichier pour le vérifier avant de remplacer l’ancien et conserve une sauvegarde chiffrée. L’import permet de vérifier le lot avant écriture. Le tableau de bord présenté ici utilise un coffre fictif.
 
 [![Tableau de bord Windows du coffre de démonstration WYN Vault](captures/vault.webp)](captures/vault.webp?raw=1)
 
 ### Espace ordinateur
 
-Ce script de maintenance aide à choisir quelles versions d’un installateur conserver. La simulation porte sur cinq versions fictives. La visionneuse Windows affiche les deux versions à conserver et les trois candidates au nettoyage.
+Les compilations et installateurs successifs occupent vite plusieurs gigaoctets. J’ai automatisé leur rétention avec PowerShell après validation de la nouvelle livraison. Le script distingue les produits et les dossiers, conserve les deux dernières versions validées et produit un plan consultable avant nettoyage.
+
+Les contrôles couvrent les nouvelles compilations incomplètes, les fichiers verrouillés et les chemins hors du périmètre attendu. Dans la capture, la simulation classe cinq versions fictives dans la visionneuse Windows. L’objectif est de libérer de l’espace tout en préservant les versions nécessaires à une reprise.
 
 [![Résultat de la simulation sur cinq versions dans la visionneuse Windows](captures/espace.webp)](captures/espace.webp?raw=1)
 
@@ -130,25 +170,33 @@ Ce script de maintenance aide à choisir quelles versions d’un installateur co
 
 ### Mon Premier PC
 
-Mon Premier PC propose 31 activités éducatives sur trois niveaux. Dans « Attrape les ballons », l’enfant exerce sa précision à la souris en suivant l’ordre des symboles de la carte. Une consigne sonore accompagne l’exercice.
+Mon Premier PC est une application éducative Windows en français qui propose 31 activités sur trois niveaux. J’ai associé des gestes informatiques à des consignes parlées que l’enfant peut réécouter. Dans « Attrape les ballons », il repère une suite de symboles et clique sur les ballons dans le bon ordre. Le jeu exerce à la fois l’attention et la précision à la souris.
+
+L’application C# embarque les voix et les illustrations dans un exécutable autonome. Une famille peut la copier sur un ordinateur et lancer une activité hors connexion. Les réglages et la progression sont conservés dans le profil Windows.
 
 [![Partie en cours avec une suite de symboles à retrouver sur les ballons](captures/premier-pc.webp)](captures/premier-pc.webp?raw=1)
 
 ### L’Atlas des lucioles
 
-Dans cette aventure interactive en douze étapes, l’enfant accompagne Milo pour rallumer quatre lumières. La partie commence dans une forêt où les premières lucioles apparaissent à l’écran.
+Dans L’Atlas des lucioles, l’enfant accompagne Milo pour rallumer quatre lumières au cours de douze étapes. J’ai conçu les consignes pour qu’il puisse avancer sans savoir lire. Une voix annonce la tâche, une main montre le geste, et un signe visuel indique quand passer à la suite. Le carnet permet de réécouter les mots rencontrés.
+
+Le choix des interactions sert l’apprentissage. Un déplacement peut se faire en deux clics ou par glisser-déposer selon le réglage choisi par le parent. Les étapes introduisent aussi des gestes simples au clavier. L’édition Windows portable embarque le jeu et les voix françaises.
 
 [![Milo et deux lucioles dans la forêt pendant une partie](captures/atlas.webp)](captures/atlas.webp?raw=1)
 
 ### Rallye Panache
 
-Rallye Panache propose des courses, un garage et des défis. Sur le circuit Quai des néons, le joueur suit sa position, sa vitesse et la carte du tracé pendant la course.
+Rallye Panache est un jeu de course Windows. J’y ai construit le rendu du circuit, la conduite, le classement en course et le retour sonore dans une même application C#. La position sur le tracé détermine en permanence ce qu’affichent la mini-carte, le compteur de tours et le classement.
+
+Le jeu propose un garage, des défis et plusieurs circuits. Sur « Quai des néons », les virages, les rivaux et les repères visuels donnent au joueur les informations dont il a besoin pour adapter sa trajectoire. Cette réalisation montre mon travail sur l’interaction en temps réel, du calcul de l’état du jeu à ce que le joueur voit et entend.
 
 [![Premier tour sur le circuit Quai des néons, avec vitesse, classement et mini-carte](captures/rallye.webp)](captures/rallye.webp?raw=1)
 
 ### Le Gardien de l’Étoile Magique
 
-Ce court-métrage explore le passage de l’illustration au plan animé. Ce photogramme est extrait du montage pilote de la rencontre. On retrouve le même plan dans [la fenêtre de Wyn Video](#wyn-video), avec ses pistes de montage.
+Le Gardien de l’Étoile Magique est un court-métrage en production. J’utilise ce projet pour travailler le passage d’une illustration à un plan animé, puis son intégration à une séquence. La génération vidéo s’exécute localement à partir d’illustrations de référence. Le scénario et le découpage donnent à chaque plan une action et une durée prévues.
+
+Le pilote est assemblé dans Wyn Video avec des pistes distinctes pour les voix, la musique, les bruitages et les sous-titres. Des scripts vérifient la cadence, la durée, la présence des pistes et le décodage. Le photogramme ci-dessous correspond à la rencontre, que l’on retrouve également dans le montage. [Voir la fenêtre de Wyn Video](#wyn-video)
 
 [![Photogramme du court-métrage montrant la rencontre avec une étoile lumineuse](captures/gardien.webp)](captures/gardien.webp?raw=1)
 
