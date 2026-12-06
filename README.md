@@ -18,9 +18,9 @@ Je conçois et développe des **assistants IA, des chaînes de traitement de don
 
 ## Mes projets
 
-Les 22 logiciels et créations sont présentés ci-dessous, avec leur fiche et leurs captures. Les [quatre études de cas BI](#quatre-études-de-cas) donnent aussi accès aux rapports et au code public.
+Les 23 logiciels et créations sont présentés ci-dessous. Les [quatre études de cas BI](#quatre-études-de-cas) donnent aussi accès aux rapports et au code public.
 
-- **[IA, données et automatisation](#ia-données-et-automatisation)**  [BI Copilot Studio](#bi-copilot-studio) · [WYN DevHub](#wyn-devhub) · [WYN Analytics](#wyn-analytics) · [WYN Prospect](#wyn-prospect)
+- **[IA, données et automatisation](#ia-données-et-automatisation)**  [BI Copilot Studio](#bi-copilot-studio) · [WYN DevHub](#wyn-devhub) · [WYN App Publisher](#wyn-app-publisher) · [WYN Analytics](#wyn-analytics) · [WYN Prospect](#wyn-prospect)
 - **[Commerce et gestion](#commerce-et-gestion)**  [Parycy](#parycy) · [Veltiko Studio](#veltiko-studio) · [CashPilot](#cashpilot) · [RelancePro](#relancepro) · [WYN Copilote](#wyn-copilote) · [WYN Cockpit](#wyn-cockpit) · [CIVOREA](#civorea) · [WYN Group](#wyn-group)
 - **[Vie quotidienne](#vie-quotidienne)**  [Quotileo](#quotileo) · [Toutipres](#toutipres) · [Roue interactive des émotions](#roue-interactive-des-émotions)
 - **[Documents, vidéo et outils du poste](#documents-vidéo-et-outils-du-poste)**  [WYNPDF](#wynpdf) · [Wyn Video](#wyn-video) · [WYN Vault](#wyn-vault)
@@ -43,6 +43,14 @@ WYN DevHub est un espace de travail local pour gérer les projets de développem
 J’ai relié l’interface Tauri à un moteur Rust qui prépare et vérifie les changements. Avant une écriture, l’utilisateur peut relire les différences fichier par fichier et approuver la proposition. Le moteur vérifie ensuite que le fichier correspond toujours à la version examinée, ce qui évite d’appliquer un plan devenu obsolète.
 
 [![Catalogue des conventions reconnues par les assistants de développement dans WYN DevHub](galerie/captures/devhub.webp)](galerie/captures/devhub.webp?raw=1)
+
+### WYN App Publisher
+
+WYN App Publisher est un logiciel de pilotage des livraisons Android. Chaque application dispose d’un parcours qui rassemble les contrôles, les décisions et les tâches à traiter. Le responsable voit ce qui bloque la prochaine étape et peut retrouver la preuve associée à un contrôle terminé.
+
+J’ai relié le suivi des tâches à la préparation des dossiers de publication. Les informations de version, les fichiers de livraison, les textes de la fiche et ses visuels sont réunis dans le même espace. La préparation se fait en local et les actions externes sont soumises à validation.
+
+[![Fiche d’une application fictive et parcours de publication Android dans WYN App Publisher](galerie/captures/wyn-app-publisher.webp)](galerie/captures/wyn-app-publisher.webp?raw=1)
 
 ### WYN Analytics
 
@@ -118,11 +126,11 @@ J’ai modélisé ce cycle dans PostgreSQL et conçu l’interface avec Next.js 
 
 ### CIVOREA
 
-CIVOREA est un intranet de suivi du courrier physique et des dossiers administratifs. Il permet aux services de savoir à qui un pli a été confié, qui l’a réceptionné et quelles actions restent en attente. L’application relie le registre au parapheur, à l’agenda et à la médiation.
+CIVOREA est un logiciel institutionnel de gestion des courriers et des dossiers administratifs. Le registre permet de savoir à quel service un pli a été confié, qui l’a réceptionné et quelles actions sont en attente. Le logiciel réunit également un parapheur, un agenda et des tableaux de pilotage.
 
-J’ai modélisé le circuit des plis autour des remises et confirmations de réception entre l’accueil, le cabinet et les services destinataires. Chaque rôle accède à son périmètre. Le registre conserve la référence et les mouvements successifs pour que le suivi reste compréhensible après une réaffectation.
+J’ai conçu la reprise d’un registre existant depuis Excel ou CSV. L’utilisateur associe les colonnes, vérifie les lignes avant import et peut retrouver un pli à partir de son ancienne référence. Les droits par rôle s’appliquent à la consultation et à l’export des résultats. L’historique des remises permet de suivre le pli même après une réaffectation.
 
-[![Registre des courriers entrants dans CIVOREA avec dossiers fictifs et filtres](galerie/captures/civorea.webp)](galerie/captures/civorea.webp?raw=1)
+[![Registre institutionnel des courriers entrants avec des dossiers fictifs, des filtres et un accès à l’export](galerie/captures/civorea.webp)](galerie/captures/civorea.webp?raw=1)
 
 ### WYN Group
 
@@ -142,9 +150,11 @@ Quotileo est une application installable d’organisation personnelle et familia
 
 J’ai organisé les 14 services en trois rubriques qui couvrent la vie quotidienne, les démarches et conseils, ainsi que l’entraide et la proximité. Le catalogue et son filtre par thème restent accessibles depuis la navigation. Les fonctions personnelles, comme le budget, l’agenda et les listes de courses, s’utilisent sans compte et restent disponibles hors ligne. Les données sont enregistrées sur l’appareil, avec export et restauration de sauvegarde.
 
-[![Catalogue des 14 services de Quotileo, classés dans les trois rubriques](galerie/captures/quotileo.webp)](galerie/captures/quotileo.webp?raw=1)
+Le tableau de bord du budget rassemble désormais le solde mensuel, l’épargne et les abonnements. Les guides de démarches proposent des listes d’étapes personnalisables. L’utilisateur peut les rattacher à ses tâches ou archiver une démarche terminée pour en retrouver le récapitulatif.
 
-[Voir l’accueil Mon quotidien et ses trois accès directs](galerie/captures/quotileo-accueil.webp?raw=1) · [Voir le parcours Aidez-moi à choisir](galerie/captures/quotileo-choisir.webp?raw=1)
+[![Tableau de bord du budget Quotileo avec plafond mensuel, reste à dépenser, épargne et abonnements](galerie/captures/quotileo-budget.webp)](galerie/captures/quotileo-budget.webp?raw=1)
+
+[Voir le catalogue des 14 services](galerie/captures/quotileo.webp?raw=1) · [Voir l’accueil Mon quotidien](galerie/captures/quotileo-accueil.webp?raw=1) · [Voir le parcours Aidez-moi à choisir](galerie/captures/quotileo-choisir.webp?raw=1)
 
 ### Toutipres
 
@@ -173,6 +183,8 @@ J’ai développé une page HTML autonome qui embarque l’illustration et les c
 WYNPDF est un atelier documentaire Windows pour lire, modifier et convertir des PDF. Il permet de réorganiser les pages, annoter un document, reconnaître du texte et extraire des tableaux vers Excel.
 
 J’ai conçu en Python un parcours de conversion qui laisse l’utilisateur vérifier et corriger les cellules détectées dans une grille avant l’export. La copie de travail et son historique facilitent les reprises, tandis que les opérations de protection ou de signature génèrent un fichier distinct.
+
+La reconnaissance de texte s’étend désormais aux manuscrits et aux photos de documents. Le traitement s’exécute localement. Un aperçu modifiable permet de relire la transcription avant de la copier ou de l’exporter.
 
 [Voir aussi la sélection et la fusion de pages](galerie/captures/pdf-fusion.webp?raw=1)
 

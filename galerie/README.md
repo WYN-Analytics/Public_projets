@@ -14,6 +14,10 @@ Toutes les descriptions et les captures sont réunies dans le portfolio. [Ouvrir
 
 [Voir la fiche et les captures](../README.md#wyn-devhub)
 
+### WYN App Publisher
+
+[Voir la fiche et la capture](../README.md#wyn-app-publisher)
+
 ### WYN Analytics
 
 [Voir la fiche et les captures](../README.md#wyn-analytics)
