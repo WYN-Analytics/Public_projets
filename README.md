@@ -1,20 +1,45 @@
-# Wilfried YA | IA appliquée, logiciels métier et analyse de données
+# Wilfried YA
 
-Je conçois et développe des **assistants IA, des chaînes de traitement de données et des logiciels métier**. Je prends en charge le parcours complet, de la modélisation des données et des règles métier à l’interface. Une équipe peut ainsi interroger ses données, vérifier l’origine d’une réponse et retrouver le calcul qui a produit un indicateur.
+Je développe des applications pour le quotidien et le pilotage des commerces. Je travaille aussi sur l’analyse de données et les assistants IA.
 
-- **IA appliquée et orchestration.** Je conçois des assistants RAG qui s’appuient sur les documents sources. Dans BI Copilot Studio, j’orchestre le passage d’une question métier à une requête SQL ou DAX, son exécution via le connecteur adapté et la lecture du résultat. [Voir BI Copilot Studio](#bi-copilot-studio)
-- **Data engineering et BI.** Dans WYN Analytics, j’ai conçu des pipelines de transformation versionnés qui génèrent du code Python Pandas et peuvent être rejoués sur de nouveaux fichiers. Mes études Power BI montrent également mon travail sur la qualité des données, la modélisation SQL et les mesures DAX. [Voir WYN Analytics](#wyn-analytics) · [Voir mes études BI](#quatre-études-de-cas)
-- **Logiciels métier.** Avec Parycy, j’ai construit un SaaS qui relie le contrôle des imports Excel et CSV au suivi du chiffre d’affaires et de la rentabilité par boutique. Le commerçant peut partir de ses fichiers de ventes, comparer ses canaux et retrouver les résultats dans ses rapports. [Voir Parycy](#parycy)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="#quotileo"><img src="galerie/captures/selection-quotileo.webp" width="100%" alt="Quotileo - Accueil, services et agenda sur Android"></a><br>
+<strong><a href="#quotileo">Quotileo</a></strong><br>
+Organiser ses repas, ses courses et son budget.<br>
+<strong><a href="https://play.google.com/store/apps/details?id=app.quotileo.mobile&amp;hl=fr&amp;gl=FR">Installer sur Google Play</a></strong> · <a href="https://www.wyngroup.fr/logiciels/quotileo#installation">Web sur demande</a>
+</td>
+<td width="50%" valign="top">
+<a href="#parycy"><img src="galerie/captures/selection-parycy.webp" width="100%" alt="Parycy - Ventes et panier moyen dans la démo interactive"></a><br>
+<strong><a href="#parycy">Parycy</a></strong><br>
+Comparer ses ventes et suivre sa rentabilité.<br>
+<strong><a href="https://www.parycy.fr/#demonstration">Essayer la démo</a></strong> · <a href="https://www.parycy.fr/">Ouvrir Parycy</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="#wyn-vault"><img src="galerie/captures/selection-wyn-vault.webp" width="100%" alt="WYN Vault - Coffre de démonstration, fiche et verrouillage"></a><br>
+<strong><a href="#wyn-vault">WYN Vault</a></strong><br>
+Gérer ses mots de passe sur Windows et Android.<br>
+<strong><a href="https://www.wyngroup.fr/contact">Demander un accès</a></strong> · <a href="https://www.wyngroup.fr/logiciels/wyn-vault#installation">Versions</a>
+</td>
+<td width="50%" valign="top">
+<a href="#toutipres"><img src="galerie/captures/selection-toutipres.webp" width="100%" alt="Toutipres - Catalogue web et stations à Lyon sur Android"></a><br>
+<strong><a href="#toutipres">Toutipres</a></strong><br>
+Trouver une station, un commerce ou une sortie.<br>
+<strong><a href="https://www.toutipres.fr/telechargements/Toutipres-1.1.81-Bleu-Nuit.apk">Télécharger l’APK</a></strong> · <a href="https://www.toutipres.fr/">Ouvrir le site</a>
+</td>
+</tr>
+</table>
 
-[Sites en ligne](#sites-et-applications-en-ligne) · [Mes projets](#mes-projets) · [IA documentaire et orchestration](#ia-documentaire-et-orchestration) · [Études de cas BI](#quatre-études-de-cas) · [Contact](#travaillons-ensemble)
+**[Les 23 projets](#mes-projets)** · [IA et automatisation](#ia-données-et-automatisation) · [Études de cas BI](#quatre-études-de-cas) · [WYN Group](https://www.wyngroup.fr/) · [Contact](https://www.wyngroup.fr/contact)
 
 ## Sites et applications en ligne
 
-- **Parycy** - Analyse des ventes et de la rentabilité pour les commerces. [Visiter le site officiel](https://www.parycy.fr/)
-- **Veltiko Studio** - Caisse web, catalogue et gestion des stocks pour boutiques et bars. [Ouvrir l’application](https://veltiko.wyngroup.fr/)
-- **Toutipres** - Outils de recherche locale et services du quotidien. [Utiliser Toutipres](https://www.toutipres.fr/)
-- **Roue interactive des émotions** - Explorer les émotions dans le navigateur. [Essayer la roue](https://willya336.github.io/Gestion_des_emotions/)
-- **WYN Group** - Présentation de mes prestations et logiciels, dont CashPilot et RelancePro. [Visiter WYN Group](https://www.wyngroup.fr/) · [Fiche CashPilot](https://www.wyngroup.fr/logiciels/cashpilot) · [Fiche RelancePro](https://www.wyngroup.fr/logiciels/relancepro)
+- [Veltiko Studio](https://veltiko.wyngroup.fr/) réunit la caisse, le catalogue et les stocks pour les boutiques et les bars.
+- [Roue interactive des émotions](https://willya336.github.io/Gestion_des_emotions/) aide à mettre des mots sur une émotion.
+- [WYN Group](https://www.wyngroup.fr/) présente mes prestations en analyse de données, automatisation, développement de logiciels et création de sites.
 
 ## Mes projets
 
@@ -72,15 +97,15 @@ J’ai conçu une interface de campagne multicanale qui associe l’e-mail et l�
 
 ### Parycy
 
-[Visiter le site officiel](https://www.parycy.fr/) · [Se connecter à Parycy](https://www.parycy.fr/auth/connexion)
+**[Essayer la démo interactive](https://www.parycy.fr/#demonstration)** · [Ouvrir le site](https://www.parycy.fr/) · [Se connecter](https://www.parycy.fr/auth/connexion)
 
-Parycy est une application SaaS de pilotage commercial et financier. Elle transforme les fichiers de ventes et de charges d’un commerce en tableaux de bord et rapports. Le commerçant peut comparer ses périodes, identifier ses principaux canaux de vente et examiner sa rentabilité à partir des données disponibles.
+Pourquoi le chiffre d’affaires baisse-t-il alors que le nombre de commandes reste stable ? Dans la démo, choisissez un canal de vente puis une journée. La courbe, la répartition des ventes et le panier moyen se mettent à jour ensemble. Les données sont fictives et aucun fichier n’est nécessaire.
 
-J’ai pris en charge la chaîne de l’import Excel ou CSV jusqu’à la restitution des indicateurs, avec des règles d’accès PostgreSQL par boutique. Le copilote métier s’appuie sur les indicateurs et signaux calculés pour expliquer un écart, signaler un risque ou demander une précision lorsque la question est ambiguë.
+[![Tableau de bord Parycy avec le chiffre d’affaires, les commandes, le panier moyen et les ventes par canal](galerie/captures/parycy-demo.webp)](galerie/captures/parycy-demo.webp?raw=1)
 
-[![Page d’accueil du site officiel parycy.fr sur ordinateur](galerie/captures/parycy.webp)](galerie/captures/parycy.webp?raw=1)
+J’ai développé le parcours qui transforme les fichiers Excel ou CSV de ventes et de charges en indicateurs par boutique. PostgreSQL gère les droits d’accès. Le copilote s’appuie sur les calculs pour expliquer les écarts et demander une précision en cas d’ambiguïté.
 
-[Ouvrir la capture de la page Solutions](galerie/captures/parycy-solutions.webp?raw=1) · [Consulter la page Solutions sur parycy.fr](https://www.parycy.fr/solutions)
+[Voir l’accueil](galerie/captures/parycy.webp?raw=1) · [Voir les solutions par métier](galerie/captures/parycy-solutions.webp?raw=1) · [Explorer les solutions sur le site](https://www.parycy.fr/solutions)
 
 ### Veltiko Studio
 
@@ -96,7 +121,7 @@ J’ai conçu la validation du ticket et la mise à jour des stocks comme une se
 
 CashPilot est un logiciel Windows de suivi des créances clients. Il centralise les factures, les règlements et les échéances pour aider une entreprise à repérer les retards, prioriser les relances et prévoir ses encaissements.
 
-J’ai développé l’application avec Tauri, React et Rust autour d’une base SQLite chiffrée sur le poste. Après l’import, l’utilisateur peut rapprocher les règlements et les factures pour préparer une relance au bon montant, en tenant compte des règlements déjà reçus. [Voir la fiche WYN Group](https://www.wyngroup.fr/logiciels/cashpilot)
+J’ai développé l’application avec Tauri, React et Rust autour d’une base SQLite chiffrée sur le poste. Après l’import, l’utilisateur peut rapprocher les règlements et les factures pour préparer une relance au bon montant, en tenant compte des règlements déjà reçus.
 
 [![Tableau de bord des encaissements et des relances avec les montants floutés](galerie/captures/cashpilot.webp)](galerie/captures/cashpilot.webp?raw=1)
 
@@ -104,7 +129,7 @@ J’ai développé l’application avec Tauri, React et Rust autour d’une base
 
 RelancePro est un logiciel Windows de préparation des campagnes de relance. Il transforme une liste Excel ou CSV en contacts à qualifier, cas à corriger et relances prêtes à être relues. L’équipe peut traiter les doublons, les fiches incomplètes et les oppositions avant de poursuivre.
 
-J’ai conçu le parcours autour de modèles réutilisables et d’une validation humaine avant l’envoi. La préparation fonctionne en local avec React, Tauri et SQLite. L’intégration facultative de WhatsApp Business Platform permet de relier ce travail à la messagerie professionnelle. [Voir la fiche WYN Group](https://www.wyngroup.fr/logiciels/relancepro)
+J’ai conçu le parcours autour de modèles réutilisables et d’une validation humaine avant l’envoi. La préparation fonctionne en local avec React, Tauri et SQLite. L’intégration facultative de WhatsApp Business Platform permet de relier ce travail à la messagerie professionnelle.
 
 [![Bibliothèque de modèles de relance avec suivi des validations](galerie/captures/relancepro.webp)](galerie/captures/relancepro.webp?raw=1)
 
@@ -134,37 +159,47 @@ J’ai conçu la reprise d’un registre existant depuis Excel ou CSV. L’utili
 
 ### WYN Group
 
-[Visiter WYN Group](https://www.wyngroup.fr/)
+[Visiter WYN Group](https://www.wyngroup.fr/) · [Prendre contact](https://www.wyngroup.fr/contact)
 
-WYN Group présente mes prestations en data, en automatisation et en développement de logiciels. Le site oriente les commerçants et les petites entreprises vers une offre en fonction de leur besoin, comme le suivi des ventes, le traitement des retards de paiement ou la préparation des relances.
+J’ai conçu le site avec Next.js et TypeScript. Les fiches présentent chaque logiciel à partir d’un exemple concret, puis proposent des captures et les options d’accès selon l’appareil.
 
-J’ai conçu le site avec Next.js et TypeScript. Les pages de Parycy, CashPilot et RelancePro suivent une structure commune qui donne rapidement accès aux usages, aux fonctions et au contact, avec des exemples propres à chaque produit.
-
-[![Accueil du site public WYN Group](galerie/captures/wyn-group.webp)](galerie/captures/wyn-group.webp?raw=1)
+[![Accueil de WYN Group et présentation des prestations](galerie/captures/wyn-group.webp)](galerie/captures/wyn-group.webp?raw=1)
 
 ## Vie quotidienne
 
 ### Quotileo
 
-Quotileo est une application installable d’organisation personnelle et familiale. Depuis l’accueil « Mon quotidien », l’utilisateur peut organiser sa journée, préparer ses courses ou noter une dépense. Le parcours « Aidez-moi à choisir » l’oriente vers le bon outil selon ce qu’il souhaite faire ou acheter.
+**[Installer sur Google Play](https://play.google.com/store/apps/details?id=app.quotileo.mobile&hl=fr&gl=FR)** · [Demander la version web](https://www.wyngroup.fr/contact) · [Guide d’installation](https://www.wyngroup.fr/logiciels/quotileo#installation)
 
-J’ai organisé les 14 services en trois rubriques qui couvrent la vie quotidienne, les démarches et conseils, ainsi que l’entraide et la proximité. Le catalogue et son filtre par thème restent accessibles depuis la navigation. Les fonctions personnelles, comme le budget, l’agenda et les listes de courses, s’utilisent sans compte et restent disponibles hors ligne. Les données sont enregistrées sur l’appareil, avec export et restauration de sauvegarde.
+Un rendez-vous à noter, un repas à prévoir ou une dépense à enregistrer ? Depuis l’accueil, choisissez une action ou ouvrez le catalogue des 14 services. Les listes de courses, l’agenda et le budget fonctionnent sans compte, même hors ligne.
 
-Le tableau de bord du budget rassemble désormais le solde mensuel, l’épargne et les abonnements. Les guides de démarches proposent des listes d’étapes personnalisables. L’utilisateur peut les rattacher à ses tâches ou archiver une démarche terminée pour en retrouver le récapitulatif.
+J’ai relié les recettes, les stocks et les courses pour que l’on puisse partir des produits déjà disponibles et compléter la liste avec ce qui manque. Les données personnelles restent sur l’appareil. Une sauvegarde permet de les transférer lors d’un changement de téléphone.
 
-[![Tableau de bord du budget Quotileo avec plafond mensuel, reste à dépenser, épargne et abonnements](galerie/captures/quotileo-budget.webp)](galerie/captures/quotileo-budget.webp?raw=1)
+<p>
+<a href="galerie/captures/quotileo-android-accueil.webp?raw=1"><img src="galerie/captures/quotileo-android-accueil.webp" width="32%" alt="Accueil de Quotileo et ajouts rapides"></a>
+<a href="galerie/captures/quotileo-android-services.webp?raw=1"><img src="galerie/captures/quotileo-android-services.webp" width="32%" alt="Mes courses et Ma cuisine dans le catalogue"></a>
+<a href="galerie/captures/quotileo-android-agenda.webp?raw=1"><img src="galerie/captures/quotileo-android-agenda.webp" width="32%" alt="Agenda mensuel et rappels"></a>
+</p>
 
-[Voir le catalogue des 14 services](galerie/captures/quotileo.webp?raw=1) · [Voir l’accueil Mon quotidien](galerie/captures/quotileo-accueil.webp?raw=1) · [Voir le parcours Aidez-moi à choisir](galerie/captures/quotileo-choisir.webp?raw=1)
+*Ces captures présentent la version Android en préparation. Certains écrans peuvent différer de la version sur Google Play.*
+
+[Voir le tableau de bord du budget](galerie/captures/quotileo-budget.webp?raw=1) · [Voir le guide de choix](galerie/captures/quotileo-choisir.webp?raw=1)
 
 ### Toutipres
 
-[Utiliser Toutipres](https://www.toutipres.fr/) · [Voir les outils en images](galerie/toutipres.md)
+**[Télécharger Toutipres pour Android (APK 1.1.81, 29 Mo)](https://www.toutipres.fr/telechargements/Toutipres-1.1.81-Bleu-Nuit.apk)** · [Ouvrir le site](https://www.toutipres.fr/) · [Voir les 25 outils en images](galerie/toutipres.md)
 
-Toutipres regroupe 23 outils d’information pratique. On peut trouver un parking, repérer une station-service, vérifier un rappel de produit ou préparer une démarche depuis le même site. Les résultats s’affichent en liste, en fiche ou sur une carte selon la recherche.
+Pour choisir où faire le plein, indiquez un lieu, un carburant et une distance. La carte situe les stations et la liste permet de comparer le prix au litre et le trajet. Sur Android, ouvrez la fiche d’une station pour retrouver les informations disponibles et leur source.
 
-J’ai conçu les recherches pour restituer la source et les limites des données. Une station reste localisable lorsque son prix est ancien, avec une indication visible. Pour un rappel de produit, la fiche explique le motif et mène à l’avis officiel.
+<p>
+<a href="galerie/captures/toutipres-android-explorer.webp?raw=1"><img src="galerie/captures/toutipres-android-explorer.webp" width="32%" alt="Carte et catégories de Toutipres"></a>
+<a href="galerie/captures/toutipres-android-filtres.webp?raw=1"><img src="galerie/captures/toutipres-android-filtres.webp" width="32%" alt="Critères de recherche du carburant"></a>
+<a href="galerie/captures/toutipres-android-stations.webp?raw=1"><img src="galerie/captures/toutipres-android-stations.webp" width="32%" alt="Prix et trajets pour deux stations à Lyon"></a>
+</p>
 
-[![Catalogue complet des 23 outils de Toutipres, avec leurs illustrations](galerie/captures/toutipres.webp)](galerie/captures/toutipres.webp?raw=1)
+J’ai regroupé les 25 outils en cinq rubriques. On peut notamment chercher un [commerce](https://www.toutipres.fr/commerces), un [hôtel](https://www.toutipres.fr/hotels) ou un [parking](https://www.toutipres.fr/parkings). Sur iPhone et iPad, ouvrez le site dans Safari puis choisissez « Partager » et « Sur l’écran d’accueil ».
+
+[Voir le catalogue sur ordinateur](galerie/captures/toutipres.webp?raw=1) · [Comparer les versions web et Android](https://www.wyngroup.fr/logiciels/toutipres#installation)
 
 ### Roue interactive des émotions
 
@@ -200,15 +235,24 @@ Je développe le moteur de rendu autour des mêmes repères temporels que l’in
 
 ### WYN Vault
 
-WYN Vault est un coffre chiffré hors ligne pour Windows et Android. Il classe les accès et les ressources d’un projet, centralise leurs échéances et facilite le transfert d’un inventaire entre appareils. Il s’appuie sur le format KDBX de l’écosystème KeePass.
+**[Demander WYN Vault](https://www.wyngroup.fr/contact)** · [Choisir sa version](https://www.wyngroup.fr/logiciels/wyn-vault#installation)
 
-J’ai intégré la sauvegarde et la vérification au parcours d’écriture. Sur Windows, le coffre contrôle le nouveau fichier avant de remplacer l’ancien et garde une sauvegarde chiffrée. L’import permet d’examiner les fiches avant leur ajout, tandis que les identifiants restent stables lors des mises à jour.
+WYN Vault est un coffre chiffré hors ligne pour Windows et Android. Les familles et les favoris aident à retrouver un accès. Depuis une fiche, on peut copier séparément l’identifiant et le mot de passe, ou générer un nouveau mot de passe.
 
-[![Tableau de bord Windows de WYN Vault avec les projets, ressources et échéances](galerie/captures/vault.webp)](galerie/captures/vault.webp?raw=1)
+<p>
+<a href="galerie/captures/wyn-vault-android-acces.webp?raw=1"><img src="galerie/captures/wyn-vault-android-acces.webp" width="24%" alt="Familles et favoris du coffre de démonstration"></a>
+<a href="galerie/captures/wyn-vault-android-fiche.webp?raw=1"><img src="galerie/captures/wyn-vault-android-fiche.webp" width="24%" alt="Messagerie fictive et mot de passe masqué"></a>
+<a href="galerie/captures/wyn-vault-android-reglages.webp?raw=1"><img src="galerie/captures/wyn-vault-android-reglages.webp" width="24%" alt="Délai de verrouillage et sauvegardes"></a>
+<a href="galerie/captures/wyn-vault-android-echanges.webp?raw=1"><img src="galerie/captures/wyn-vault-android-echanges.webp" width="24%" alt="Transfert chiffré entre appareils"></a>
+</p>
 
-Le catalogue des ressources permet de retrouver une fiche par projet ou type d’infrastructure.
+*Les captures Android montrent un coffre de démonstration avec des identifiants fictifs.*
 
-[![Liste et fiche des ressources fictives dans WYN Vault en thème clair](galerie/captures/vault-infrastructure.webp)](galerie/captures/vault-infrastructure.webp?raw=1)
+J’ai prévu un transfert chiffré pour échanger une sélection de fiches entre les deux appareils. Sur Windows, l’application vérifie le nouveau fichier avant de remplacer le précédent et conserve une sauvegarde chiffrée.
+
+Les versions Windows 64 bits (installateur ou portable) et Android 11 ou plus récent sont disponibles sur demande. Précisez votre appareil dans le formulaire. L’activation Android est liée au téléphone.
+
+[Voir le tableau de bord Windows](galerie/captures/vault.webp?raw=1) · [Voir les ressources par projet](galerie/captures/vault-infrastructure.webp?raw=1)
 
 ## Jeux, apprentissage et animation
 

@@ -1,6 +1,8 @@
 # Galerie des réalisations de Wilfried YA
 
-Toutes les descriptions et les captures sont réunies dans le portfolio. [Ouvrir tous les projets](../README.md#mes-projets)
+[Quotileo](../README.md#quotileo) · [Parycy](../README.md#parycy) · [WYN Vault](../README.md#wyn-vault) · [Toutipres](../README.md#toutipres)
+
+[Ouvrir le portfolio](../README.md) · [Voir les 25 outils de Toutipres](toutipres.md)
 
 ## IA, données et automatisation
 
