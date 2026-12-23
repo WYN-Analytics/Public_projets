@@ -12,15 +12,15 @@ De l’analyse du besoin à la mise en production, je pilote l’ensemble du cyc
 
 Découvrez une sélection de produits numériques que j’ai conçus et développés, accessibles en ligne ou disponibles sur mobile.
 
-- **[WYN Group](https://www.wyngroup.fr/)** — Le site de mon entreprise, spécialisée en Data, Business Intelligence, intelligence artificielle, automatisation et développement de solutions numériques sur mesure.
+- **[WYN Group](https://www.wyngroup.fr/)** : Le site de mon entreprise, spécialisée en Data, Business Intelligence, intelligence artificielle, automatisation et développement de solutions numériques sur mesure.
 
-- **[Parycy](https://www.parycy.fr/)** — Plateforme SaaS de Business Intelligence dédiée au pilotage de la performance commerciale, à l’analyse de rentabilité et à l’aide à la décision grâce à un copilote IA.
+- **[Parycy](https://www.parycy.fr/)** : Plateforme SaaS de Business Intelligence dédiée au pilotage de la performance commerciale, à l’analyse de rentabilité et à l’aide à la décision grâce à un copilote IA.
 
-- **[Veltiko Studio](https://veltiko.wyngroup.fr/)** — Solution de gestion commerciale intégrant caisse, gestion intelligente des stocks, catalogue produits et pilotage des points de vente.
+- **[Veltiko Studio](https://veltiko.wyngroup.fr/)** : Solution de gestion commerciale intégrant caisse, gestion intelligente des stocks, catalogue produits et pilotage des points de vente.
 
-- **[Quotileo](https://play.google.com/store/apps/details?id=app.quotileo.mobile)** — Application mobile publiée sur Google Play, regroupant des outils de gestion budgétaire, de planification des repas et d’organisation du quotidien.
+- **[Quotileo](https://play.google.com/store/apps/details?id=app.quotileo.mobile)** : Application mobile publiée sur Google Play, regroupant des outils de gestion budgétaire, de planification des repas et d’organisation du quotidien.
 
-- **[Toutipres](https://www.toutipres.fr/)** — Application web progressive (PWA) installable sur smartphone, exploitant la géolocalisation et les données de proximité pour rechercher des services, découvrir des commerces et comparer les prix des carburants.
+- **[Toutipres](https://www.toutipres.fr/)** : Application web progressive (PWA) installable sur smartphone, exploitant la géolocalisation et les données de proximité pour rechercher des services, découvrir des commerces et comparer les prix des carburants.
 
 <table>
 <tr>
