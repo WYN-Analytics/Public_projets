@@ -35,11 +35,10 @@ Trouver une station, un commerce ou une sortie.<br>
 
 **[Les 23 projets](#mes-projets)** · [IA et automatisation](#ia-données-et-automatisation) · [Études de cas BI](#quatre-études-de-cas) · [WYN Group](https://www.wyngroup.fr/) · [Contact](https://www.wyngroup.fr/contact)
 
-## Sites et applications en ligne
-
-- [Veltiko Studio](https://veltiko.wyngroup.fr/) réunit la caisse, le catalogue et les stocks pour les boutiques et les bars.
-- [Roue interactive des émotions](https://willya336.github.io/Gestion_des_emotions/) aide à mettre des mots sur une émotion.
-- [WYN Group](https://www.wyngroup.fr/) présente mes prestations en analyse de données, automatisation, développement de logiciels et création de sites.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="#quotileo"><img src="galerie/captures/selection-quotileo.webp" width="100%" alt="Quotileo - Accueil, services
 
 ## Mes projets
 
