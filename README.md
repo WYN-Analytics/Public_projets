@@ -1,6 +1,26 @@
 # Wilfried YA
 
-Je développe des applications pour le quotidien et le pilotage des commerces. Je travaille aussi sur l’analyse de données et les assistants IA.
+**AI Product Builder | Data Analyst | Consultant BI**
+
+Je conçois et développe des solutions numériques qui associent analyse de données, Business Intelligence, intelligence artificielle et automatisation pour répondre à des problématiques métiers concrètes.
+
+De l’analyse du besoin à la mise en production, je pilote l’ensemble du cycle de conception de produits numériques, des plateformes SaaS aux applications web et mobiles, en passant par les logiciels métiers et les assistants IA.
+
+À travers mes réalisations, je développe une approche qui associe expertise technique, compréhension des enjeux métiers, orchestration d’agents IA et expérience utilisateur.
+
+## Solutions numériques et applications en ligne
+
+Découvrez une sélection de produits numériques que j’ai conçus et développés, accessibles en ligne ou disponibles sur mobile.
+
+- **[WYN Group](https://www.wyngroup.fr/)** — Le site de mon entreprise, spécialisée en Data, Business Intelligence, intelligence artificielle, automatisation et développement de solutions numériques sur mesure.
+
+- **[Parycy](https://www.parycy.fr/)** — Plateforme SaaS de Business Intelligence dédiée au pilotage de la performance commerciale, à l’analyse de rentabilité et à l’aide à la décision grâce à un copilote IA.
+
+- **[Veltiko Studio](https://veltiko.wyngroup.fr/)** — Solution de gestion commerciale intégrant caisse, gestion intelligente des stocks, catalogue produits et pilotage des points de vente.
+
+- **[Quotileo](https://play.google.com/store/apps/details?id=app.quotileo.mobile)** — Application mobile publiée sur Google Play, regroupant des outils de gestion budgétaire, de planification des repas et d’organisation du quotidien.
+
+- **[Toutipres](https://www.toutipres.fr/)** — Application web progressive (PWA) installable sur smartphone, exploitant la géolocalisation et les données de proximité pour rechercher des services, découvrir des commerces et comparer les prix des carburants.
 
 <table>
 <tr>
