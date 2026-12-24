@@ -52,10 +52,6 @@
 
 [Voir la fiche et les captures](../README.md#wyn-copilote)
 
-### WYN Cockpit
-
-[Voir la fiche et les captures](../README.md#wyn-cockpit)
-
 ### CIVOREA
 
 [Voir la fiche et les captures](../README.md#civorea)

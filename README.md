@@ -53,7 +53,7 @@ Trouver une station, un commerce ou une sortie.<br>
 </tr>
 </table>
 
-**[Les 23 projets](#mes-projets)** · [IA et automatisation](#ia-données-et-automatisation) · [Études de cas BI](#quatre-études-de-cas) · [WYN Group](https://www.wyngroup.fr/) · [Contact](https://www.wyngroup.fr/contact)
+**[Les 22 projets](#mes-projets)** · [IA et automatisation](#ia-données-et-automatisation) · [Études de cas BI](#quatre-études-de-cas) · [WYN Group](https://www.wyngroup.fr/) · [Contact](https://www.wyngroup.fr/contact)
 
 <table>
 <tr>
@@ -62,10 +62,10 @@ Trouver une station, un commerce ou une sortie.<br>
 
 ## Mes projets
 
-Les 23 logiciels et créations sont présentés ci-dessous. Les [quatre études de cas BI](#quatre-études-de-cas) donnent aussi accès aux rapports et au code public.
+Les 22 logiciels et créations sont présentés ci-dessous. Les [quatre études de cas BI](#quatre-études-de-cas) donnent aussi accès aux rapports et au code public.
 
 - **[IA, données et automatisation](#ia-données-et-automatisation)**  [BI Copilot Studio](#bi-copilot-studio) · [WYN DevHub](#wyn-devhub) · [WYN App Publisher](#wyn-app-publisher) · [WYN Analytics](#wyn-analytics) · [WYN Prospect](#wyn-prospect)
-- **[Commerce et gestion](#commerce-et-gestion)**  [Parycy](#parycy) · [Veltiko Studio](#veltiko-studio) · [CashPilot](#cashpilot) · [RelancePro](#relancepro) · [WYN Copilote](#wyn-copilote) · [WYN Cockpit](#wyn-cockpit) · [CIVOREA](#civorea) · [WYN Group](#wyn-group)
+- **[Commerce et gestion](#commerce-et-gestion)**  [Parycy](#parycy) · [Veltiko Studio](#veltiko-studio) · [CashPilot](#cashpilot) · [RelancePro](#relancepro) · [WYN Copilote](#wyn-copilote) · [CIVOREA](#civorea) · [WYN Group](#wyn-group)
 - **[Vie quotidienne](#vie-quotidienne)**  [Quotileo](#quotileo) · [Toutipres](#toutipres) · [Roue interactive des émotions](#roue-interactive-des-émotions)
 - **[Documents, vidéo et outils du poste](#documents-vidéo-et-outils-du-poste)**  [WYNPDF](#wynpdf) · [Wyn Video](#wyn-video) · [WYN Vault](#wyn-vault)
 - **[Jeux, apprentissage et animation](#jeux-apprentissage-et-animation)**  [Mon Premier PC](#mon-premier-pc) · [L’Atlas des lucioles](#latlas-des-lucioles) · [Rallye Panache](#rallye-panache) · [Le Gardien de l’Étoile Magique](#le-gardien-de-létoile-magique)
@@ -159,14 +159,6 @@ WYN Copilote réunit les clients, les devis, les factures, les dépenses et les 
 J’ai implémenté les règles de facturation avec Laravel et Livewire. L’utilisateur contrôle les lignes et les conditions dans le brouillon. La série de numérotation est appliquée à l’émission, puis le registre conserve l’échéance et l’état d’encaissement.
 
 [![Espace de facturation de WYN Copilote sur ordinateur](galerie/captures/copilote.webp)](galerie/captures/copilote.webp?raw=1)
-
-### WYN Cockpit
-
-WYN Cockpit suit le cycle d’une mission de conseil, de la qualification du prospect au pilotage de la prestation. Le consultant consigne le diagnostic et ses hypothèses, compare la situation actuelle à un scénario amélioré et reprend les calculs de retour sur investissement dans sa proposition.
-
-J’ai modélisé ce cycle dans PostgreSQL et conçu l’interface avec Next.js et Supabase. Le tableau de bord relie les propositions, les missions et les gains estimés. Les filtres par client, période ou prestation permettent de piloter un portefeuille et de revenir aux dossiers qui composent les indicateurs.
-
-[![Vue Pilotage de l’activité avec filtres et indicateurs commerciaux](galerie/captures/cockpit.webp)](galerie/captures/cockpit.webp?raw=1)
 
 ### CIVOREA
 
