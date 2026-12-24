@@ -72,10 +72,6 @@
 
 [Voir la fiche et les captures](../README.md#toutipres)
 
-### Roue interactive des émotions
-
-[Voir la fiche et les captures](../README.md#roue-interactive-des-émotions)
-
 ## Documents, vidéo et outils du poste
 
 [Voir la rubrique et ses captures](../README.md#documents-vidéo-et-outils-du-poste)

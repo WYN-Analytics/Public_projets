@@ -53,7 +53,7 @@ Trouver une station, un commerce ou une sortie.<br>
 </tr>
 </table>
 
-**[Les 22 projets](#mes-projets)** · [IA et automatisation](#ia-données-et-automatisation) · [Études de cas BI](#quatre-études-de-cas) · [WYN Group](https://www.wyngroup.fr/) · [Contact](https://www.wyngroup.fr/contact)
+**[Les 21 projets](#mes-projets)** · [IA et automatisation](#ia-données-et-automatisation) · [Études de cas BI](#quatre-études-de-cas) · [WYN Group](https://www.wyngroup.fr/) · [Contact](https://www.wyngroup.fr/contact)
 
 <table>
 <tr>
@@ -62,11 +62,11 @@ Trouver une station, un commerce ou une sortie.<br>
 
 ## Mes projets
 
-Les 22 logiciels et créations sont présentés ci-dessous. Les [quatre études de cas BI](#quatre-études-de-cas) donnent aussi accès aux rapports et au code public.
+Les 21 logiciels et créations sont présentés ci-dessous. Les [quatre études de cas BI](#quatre-études-de-cas) donnent aussi accès aux rapports et au code public.
 
 - **[IA, données et automatisation](#ia-données-et-automatisation)**  [BI Copilot Studio](#bi-copilot-studio) · [WYN DevHub](#wyn-devhub) · [WYN App Publisher](#wyn-app-publisher) · [WYN Analytics](#wyn-analytics) · [WYN Prospect](#wyn-prospect)
 - **[Commerce et gestion](#commerce-et-gestion)**  [Parycy](#parycy) · [Veltiko Studio](#veltiko-studio) · [CashPilot](#cashpilot) · [RelancePro](#relancepro) · [WYN Copilote](#wyn-copilote) · [CIVOREA](#civorea) · [WYN Group](#wyn-group)
-- **[Vie quotidienne](#vie-quotidienne)**  [Quotileo](#quotileo) · [Toutipres](#toutipres) · [Roue interactive des émotions](#roue-interactive-des-émotions)
+- **[Vie quotidienne](#vie-quotidienne)**  [Quotileo](#quotileo) · [Toutipres](#toutipres)
 - **[Documents, vidéo et outils du poste](#documents-vidéo-et-outils-du-poste)**  [WYNPDF](#wynpdf) · [Wyn Video](#wyn-video) · [WYN Vault](#wyn-vault)
 - **[Jeux, apprentissage et animation](#jeux-apprentissage-et-animation)**  [Mon Premier PC](#mon-premier-pc) · [L’Atlas des lucioles](#latlas-des-lucioles) · [Rallye Panache](#rallye-panache) · [Le Gardien de l’Étoile Magique](#le-gardien-de-létoile-magique)
 
@@ -213,16 +213,6 @@ Pour choisir où faire le plein, indiquez un lieu, un carburant et une distance.
 J’ai regroupé les 25 outils en cinq rubriques. On peut notamment chercher un [commerce](https://www.toutipres.fr/commerces), un [hôtel](https://www.toutipres.fr/hotels) ou un [parking](https://www.toutipres.fr/parkings). Sur iPhone et iPad, ouvrez le site dans Safari puis choisissez « Partager » et « Sur l’écran d’accueil ».
 
 [Voir le catalogue sur ordinateur](galerie/captures/toutipres.webp?raw=1) · [Télécharger le visuel Google Play](galerie/captures/toutipres-google-play.png?raw=1)
-
-### Roue interactive des émotions
-
-[Essayer la roue](https://willya336.github.io/Gestion_des_emotions/) · [Voir le code public](https://github.com/Willya336/Gestion_des_emotions)
-
-La Roue interactive des émotions aide à identifier et à nommer un ressenti. Elle associe chaque émotion à une définition, un contexte, un exemple et des niveaux d’intensité. L’illustration reste visible pendant la lecture pour aider à rapprocher des émotions voisines.
-
-J’ai développé une page HTML autonome qui embarque l’illustration et les contenus. Elle s’ouvre dans un navigateur et peut être utilisée hors connexion lors d’un atelier, en classe ou à la maison.
-
-[![Roue des émotions et panneau d’explication](galerie/captures/emotions.webp)](galerie/captures/emotions.webp?raw=1)
 
 ## Documents, vidéo et outils du poste
 
