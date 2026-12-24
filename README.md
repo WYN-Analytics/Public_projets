@@ -20,12 +20,12 @@ Découvrez une sélection de produits numériques que j’ai conçus et dévelop
 
 - **[Quotileo](https://play.google.com/store/apps/details?id=app.quotileo.mobile)** : Application mobile publiée sur Google Play, regroupant des outils de gestion budgétaire, de planification des repas et d’organisation du quotidien.
 
-- **[Toutipres](https://www.toutipres.fr/)** : Application web progressive (PWA) installable sur smartphone, exploitant la géolocalisation et les données de proximité pour rechercher des services, découvrir des commerces et comparer les prix des carburants.
+- **[Toutipres](https://play.google.com/store/apps/details?id=fr.toutipres.app)** est disponible sur Google Play et [sur le web](https://www.toutipres.fr/). L’application permet de trouver des commerces et des services à proximité, de comparer les prix des carburants et de préparer ses déplacements.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="#quotileo"><img src="galerie/captures/selection-quotileo.webp" width="100%" alt="Quotileo - Accueil, services et agenda sur Android"></a><br>
+<a href="https://play.google.com/store/apps/details?id=app.quotileo.mobile"><img src="galerie/captures/quotileo-google-play.png" width="100%" alt="Installer Quotileo sur Google Play - QR code et aperçu Android"></a><br>
 <strong><a href="#quotileo">Quotileo</a></strong><br>
 Organiser ses repas, ses courses et son budget.<br>
 <strong><a href="https://play.google.com/store/apps/details?id=app.quotileo.mobile&amp;hl=fr&amp;gl=FR">Installer sur Google Play</a></strong> · <a href="https://www.wyngroup.fr/logiciels/quotileo#installation">Web sur demande</a>
@@ -45,10 +45,10 @@ Gérer ses mots de passe sur Windows et Android.<br>
 <strong><a href="https://www.wyngroup.fr/contact">Demander un accès</a></strong> · <a href="https://www.wyngroup.fr/logiciels/wyn-vault#installation">Versions</a>
 </td>
 <td width="50%" valign="top">
-<a href="#toutipres"><img src="galerie/captures/selection-toutipres.webp" width="100%" alt="Toutipres - Catalogue web et stations à Lyon sur Android"></a><br>
+<a href="https://play.google.com/store/apps/details?id=fr.toutipres.app"><img src="galerie/captures/toutipres-google-play.png" width="100%" alt="Installer Toutipres sur Google Play - QR code et aperçu Android"></a><br>
 <strong><a href="#toutipres">Toutipres</a></strong><br>
 Trouver une station, un commerce ou une sortie.<br>
-<strong><a href="https://www.toutipres.fr/telechargements/Toutipres-1.1.81-Bleu-Nuit.apk">Télécharger l’APK</a></strong> · <a href="https://www.toutipres.fr/">Ouvrir le site</a>
+<strong><a href="https://play.google.com/store/apps/details?id=fr.toutipres.app">Installer sur Google Play</a></strong> · <a href="https://www.toutipres.fr/">Ouvrir le site</a>
 </td>
 </tr>
 </table>
@@ -206,7 +206,9 @@ J’ai relié les recettes, les stocks et les courses pour que l’on puisse par
 
 ### Toutipres
 
-**[Télécharger Toutipres pour Android (APK 1.1.81, 29 Mo)](https://www.toutipres.fr/telechargements/Toutipres-1.1.81-Bleu-Nuit.apk)** · [Ouvrir le site](https://www.toutipres.fr/) · [Voir les 25 outils en images](galerie/toutipres.md)
+**[Installer sur Google Play](https://play.google.com/store/apps/details?id=fr.toutipres.app)** · [Ouvrir le site](https://www.toutipres.fr/) · [Voir les 25 outils en images](galerie/toutipres.md)
+
+Depuis un ordinateur, [affichez le QR code](galerie/captures/Toutipres-QR-Code-Google-Play.png?raw=1) et scannez-le avec votre téléphone pour ouvrir la fiche de Toutipres publiée par **WYN Group Apps**.
 
 Pour choisir où faire le plein, indiquez un lieu, un carburant et une distance. La carte situe les stations et la liste permet de comparer le prix au litre et le trajet. Sur Android, ouvrez la fiche d’une station pour retrouver les informations disponibles et leur source.
 
@@ -218,7 +220,7 @@ Pour choisir où faire le plein, indiquez un lieu, un carburant et une distance.
 
 J’ai regroupé les 25 outils en cinq rubriques. On peut notamment chercher un [commerce](https://www.toutipres.fr/commerces), un [hôtel](https://www.toutipres.fr/hotels) ou un [parking](https://www.toutipres.fr/parkings). Sur iPhone et iPad, ouvrez le site dans Safari puis choisissez « Partager » et « Sur l’écran d’accueil ».
 
-[Voir le catalogue sur ordinateur](galerie/captures/toutipres.webp?raw=1) · [Comparer les versions web et Android](https://www.wyngroup.fr/logiciels/toutipres#installation)
+[Voir le catalogue sur ordinateur](galerie/captures/toutipres.webp?raw=1) · [Télécharger le visuel Google Play](galerie/captures/toutipres-google-play.png?raw=1)
 
 ### Roue interactive des émotions
 

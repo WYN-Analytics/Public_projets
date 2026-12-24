@@ -1,6 +1,8 @@
 # Toutipres | Les 25 outils
 
-[Ouvrir Toutipres](https://www.toutipres.fr/) · [Télécharger l’APK Android 1.1.81](https://www.toutipres.fr/telechargements/Toutipres-1.1.81-Bleu-Nuit.apk) · [Voir la fiche et les captures Android](../README.md#toutipres)
+**[Installer sur Google Play](https://play.google.com/store/apps/details?id=fr.toutipres.app)** · [Ouvrir le site](https://www.toutipres.fr/) · [Voir les captures Android](../README.md#toutipres)
+
+[![Toutipres sur Google Play - scannez le QR code ou ouvrez la fiche de WYN Group Apps](captures/toutipres-google-play.png)](https://play.google.com/store/apps/details?id=fr.toutipres.app)
 
 ## Déplacements
 
